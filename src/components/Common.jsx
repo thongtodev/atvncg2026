@@ -7,7 +7,8 @@ const nav=[
  ['performances','/cong-dien','Công diễn'],
  ['fire-power','/hoa-luc','Hỏa Lực'],
  ['inside-jokes','/inside-joke','Inside Joke'],
- ['family','/gia-toc','Gia tộc']
+ ['family','/gia-toc','Gia tộc'],
+ ['concert','/concert','Concert']
 ];
 
 function Brand(){

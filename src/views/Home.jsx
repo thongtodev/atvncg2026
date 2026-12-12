@@ -36,10 +36,8 @@ export default function Home({d}){
  return <Layout active="artists" bodyClass="home-page theme-yb" title="Niên khóa 26">
   <main className="home">
    <header className="cover">
-    <p className="running-head"><span>Kỷ yếu</span><span>Niên khóa 26</span><span>Fan project · 2026</span></p>
     <div className="cover__body">
      <div className="cover__copy">
-      <p className="cover__kicker">Lưu bút một mùa diễn</p>
       <h1 className="cover__title">Anh Trai Vượt Ngàn <em>Chông Gai</em></h1>
      </div>
      <figure className="class-photo">

@@ -2,14 +2,14 @@
 Đường dẫn lưu trong dữ liệu: images/congdien/congdien3/<thư mục>/<tên file>
 
 nha/  (8 file)
-  [~] nha-nguyen-to.webp   — Nhà Nguyên Tố
-  [~] nha-quy-tu.webp   — Nhà Quý Tử
-  [~] nha-benh-bong.webp   — Nhà Bềnh Bồng
-  [~] nha-hop-luc.webp   — Nhà Hợp Lực
-  [~] nha-ruc-ro.webp   — Nhà Rực Rỡ
-  [~] nha-my-man.webp   — Nhà Mỹ Mãn
-  [~] lien-minh-1-nha-nguyen-to-nha-benh-bong-nha-ruc-ro.webp   — Liên Minh 1 (Nhà Nguyên Tố + Nhà Bềnh Bồng + Nhà Rực Rỡ)
-  [~] lien-minh-2-nha-quy-tu-nha-my-man-nha-hop-luc.webp   — Liên Minh 2 (Nhà Quý Tử + Nhà Mỹ Mãn + Nhà Hợp Lực)
+  [x] nha-nguyen-to.webp   — Nhà Nguyên Tố
+  [x] nha-quy-tu.webp   — Nhà Quý Tử
+  [x] nha-benh-bong.webp   — Nhà Bềnh Bồng
+  [x] nha-hop-luc.webp   — Nhà Hợp Lực
+  [x] nha-ruc-ro.webp   — Nhà Rực Rỡ
+  [x] nha-my-man.webp   — Nhà Mỹ Mãn
+  [x] lien-minh-1-nha-nguyen-to-nha-benh-bong-nha-ruc-ro.webp   — Liên Minh 1 (Nhà Nguyên Tố + Nhà Bềnh Bồng + Nhà Rực Rỡ)
+  [x] lien-minh-2-nha-quy-tu-nha-my-man-nha-hop-luc.webp   — Liên Minh 2 (Nhà Quý Tử + Nhà Mỹ Mãn + Nhà Hợp Lực)
 
 tietmuc/  (8 file)
   [x] we-win-this-game.webp   — We Win This Game

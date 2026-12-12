@@ -2,9 +2,9 @@
 Đường dẫn lưu trong dữ liệu: images/congdien/congdien4/<thư mục>/<tên file>
 
 nha/  (3 file)
-  [~] lien-minh-hop-luc-ruc-ro.webp   — Liên Minh Hợp Lực Rực Rỡ
-  [~] lien-minh-quy-tu-benh-bong.webp   — Liên Minh Quý Tử Bềnh Bồng
-  [~] lien-minh-nguyen-to-my-man.webp   — Liên Minh Nguyên Tố Mỹ Mãn
+  [x] lien-minh-hop-luc-ruc-ro.webp   — Liên Minh Hợp Lực Rực Rỡ
+  [x] lien-minh-quy-tu-benh-bong.webp   — Liên Minh Quý Tử Bềnh Bồng
+  [x] lien-minh-nguyen-to-my-man.webp   — Liên Minh Nguyên Tố Mỹ Mãn
 
 tietmuc/  (7 file)
   [x] di-tim-loi-ru-nu-than-mat-troi.webp   — Đi Tìm Lời Ru Nữ Thần Mặt Trời
@@ -16,44 +16,44 @@ tietmuc/  (7 file)
   [x] dai-khai-hoan.webp   — Đại Khải Hoàn
 
 thanhvien/  (38 file)
-  [~] di-tim-loi-ru-nu-than-mat-troi-hoang-rob.webp   — Hoàng Rob · Đi Tìm Lời Ru Nữ Thần Mặt Trời
-  [~] di-tim-loi-ru-nu-than-mat-troi-thanh-duy.webp   — Thanh Duy · Đi Tìm Lời Ru Nữ Thần Mặt Trời
-  [~] di-tim-loi-ru-nu-than-mat-troi-thai-vg.webp   — Thái VG · Đi Tìm Lời Ru Nữ Thần Mặt Trời
-  [~] di-tim-loi-ru-nu-than-mat-troi-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Đi Tìm Lời Ru Nữ Thần Mặt Trời
-  [~] di-tim-loi-ru-nu-than-mat-troi-trinh-thang-binh.webp   — Trịnh Thăng Bình · Đi Tìm Lời Ru Nữ Thần Mặt Trời
-  [~] vung-xam-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Vùng Xám
-  [~] vung-xam-its-charles.webp   — It's CHARLES. · Vùng Xám
-  [~] vung-xam-ho-dong-quan.webp   — Hồ Đông Quan · Vùng Xám
-  [~] vung-xam-thom-da-lab.webp   — Thơm (Da LAB) · Vùng Xám
-  [~] vung-xam-hoang-ton.webp   — Hoàng Tôn · Vùng Xám
-  [~] giot-buon-de-lai-dong-hung.webp   — Đông Hùng · Giọt Buồn Để Lại
-  [~] giot-buon-de-lai-toki-thanh-tho.webp   — Toki Thành Thỏ · Giọt Buồn Để Lại
-  [~] giot-buon-de-lai-cheng.webp   — Cheng · Giọt Buồn Để Lại
-  [~] giot-buon-de-lai-ha-an-huy.webp   — Hà An Huy · Giọt Buồn Để Lại
-  [~] giot-buon-de-lai-thuan-nguyen.webp   — Thuận Nguyễn · Giọt Buồn Để Lại
-  [~] tich-tich-tinh-tang-tho-da-lab.webp   — Thỏ (Da LAB) · Tích Tịch Tình Tang
-  [~] tich-tich-tinh-tang-tung-mint.webp   — Tùng Mint · Tích Tịch Tình Tang
-  [~] tich-tich-tinh-tang-will.webp   — Will · Tích Tịch Tình Tang
-  [~] tich-tich-tinh-tang-hoang-rob.webp   — Hoàng Rob · Tích Tịch Tình Tang
-  [~] tich-tich-tinh-tang-hoang-dung.webp   — Hoàng Dũng · Tích Tịch Tình Tang
-  [~] tieng-ru-coi-nguon-dong-hung.webp   — Đông Hùng · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-toki-thanh-tho.webp   — Toki Thành Thỏ · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-cheng.webp   — Cheng · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-thuan-nguyen.webp   — Thuận Nguyễn · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-ko.webp   — K.O · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-osad.webp   — OSAD · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-duy-khanh.webp   — Duy Khánh · Tiếng Ru Cội Nguồn
-  [~] tieng-ru-coi-nguon-ha-an-huy.webp   — Hà An Huy · Tiếng Ru Cội Nguồn
-  [~] tren-dat-minh-mew-amazing.webp   — Mew Amazing · Trên Đất Mình
-  [~] tren-dat-minh-ho-dong-quan.webp   — Hồ Đông Quan · Trên Đất Mình
-  [~] tren-dat-minh-huynh-lap.webp   — Huỳnh Lập · Trên Đất Mình
-  [~] tren-dat-minh-its-charles.webp   — It's CHARLES. · Trên Đất Mình
-  [~] tren-dat-minh-bb-tran.webp   — BB Trần · Trên Đất Mình
-  [~] tren-dat-minh-hoang-ton.webp   — Hoàng Tôn · Trên Đất Mình
-  [~] tren-dat-minh-jun-pham.webp   — Jun Phạm · Trên Đất Mình
-  [~] tren-dat-minh-thom-da-lab.webp   — Thơm (Da LAB) · Trên Đất Mình
-  [~] tren-dat-minh-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Trên Đất Mình
-  [~] dai-khai-hoan-osad.webp   — OSAD · Đại Khải Hoàn
+  [x] di-tim-loi-ru-nu-than-mat-troi-hoang-rob.webp   — Hoàng Rob · Đi Tìm Lời Ru Nữ Thần Mặt Trời
+  [x] di-tim-loi-ru-nu-than-mat-troi-thanh-duy.webp   — Thanh Duy · Đi Tìm Lời Ru Nữ Thần Mặt Trời
+  [x] di-tim-loi-ru-nu-than-mat-troi-thai-vg.webp   — Thái VG · Đi Tìm Lời Ru Nữ Thần Mặt Trời
+  [x] di-tim-loi-ru-nu-than-mat-troi-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Đi Tìm Lời Ru Nữ Thần Mặt Trời
+  [x] di-tim-loi-ru-nu-than-mat-troi-trinh-thang-binh.webp   — Trịnh Thăng Bình · Đi Tìm Lời Ru Nữ Thần Mặt Trời
+  [x] vung-xam-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Vùng Xám
+  [x] vung-xam-its-charles.webp   — It's CHARLES. · Vùng Xám
+  [x] vung-xam-ho-dong-quan.webp   — Hồ Đông Quan · Vùng Xám
+  [x] vung-xam-thom-da-lab.webp   — Thơm (Da LAB) · Vùng Xám
+  [x] vung-xam-hoang-ton.webp   — Hoàng Tôn · Vùng Xám
+  [x] giot-buon-de-lai-dong-hung.webp   — Đông Hùng · Giọt Buồn Để Lại
+  [x] giot-buon-de-lai-toki-thanh-tho.webp   — Toki Thành Thỏ · Giọt Buồn Để Lại
+  [x] giot-buon-de-lai-cheng.webp   — Cheng · Giọt Buồn Để Lại
+  [x] giot-buon-de-lai-ha-an-huy.webp   — Hà An Huy · Giọt Buồn Để Lại
+  [x] giot-buon-de-lai-thuan-nguyen.webp   — Thuận Nguyễn · Giọt Buồn Để Lại
+  [x] tich-tich-tinh-tang-tho-da-lab.webp   — Thỏ (Da LAB) · Tích Tịch Tình Tang
+  [x] tich-tich-tinh-tang-tung-mint.webp   — Tùng Mint · Tích Tịch Tình Tang
+  [x] tich-tich-tinh-tang-will.webp   — Will · Tích Tịch Tình Tang
+  [x] tich-tich-tinh-tang-hoang-rob.webp   — Hoàng Rob · Tích Tịch Tình Tang
+  [x] tich-tich-tinh-tang-hoang-dung.webp   — Hoàng Dũng · Tích Tịch Tình Tang
+  [x] tieng-ru-coi-nguon-dong-hung.webp   — Đông Hùng · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-toki-thanh-tho.webp   — Toki Thành Thỏ · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-cheng.webp   — Cheng · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-thuan-nguyen.webp   — Thuận Nguyễn · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-ko.webp   — K.O · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-osad.webp   — OSAD · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-duy-khanh.webp   — Duy Khánh · Tiếng Ru Cội Nguồn
+  [x] tieng-ru-coi-nguon-ha-an-huy.webp   — Hà An Huy · Tiếng Ru Cội Nguồn
+  [x] tren-dat-minh-mew-amazing.webp   — Mew Amazing · Trên Đất Mình
+  [x] tren-dat-minh-ho-dong-quan.webp   — Hồ Đông Quan · Trên Đất Mình
+  [x] tren-dat-minh-huynh-lap.webp   — Huỳnh Lập · Trên Đất Mình
+  [x] tren-dat-minh-its-charles.webp   — It's CHARLES. · Trên Đất Mình
+  [x] tren-dat-minh-bb-tran.webp   — BB Trần · Trên Đất Mình
+  [x] tren-dat-minh-hoang-ton.webp   — Hoàng Tôn · Trên Đất Mình
+  [x] tren-dat-minh-jun-pham.webp   — Jun Phạm · Trên Đất Mình
+  [x] tren-dat-minh-thom-da-lab.webp   — Thơm (Da LAB) · Trên Đất Mình
+  [x] tren-dat-minh-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Trên Đất Mình
+  [x] dai-khai-hoan-osad.webp   — OSAD · Đại Khải Hoàn
 
 [x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
 Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.

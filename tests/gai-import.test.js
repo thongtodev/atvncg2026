@@ -59,6 +59,13 @@ test('SQL migration matches the overlay and never updates populated columns',()=
  assert.equal(trims.length,10);
  for(const s of trims)assert.ok(isLyricsTrim(s)&&s.trimEnd().endsWith("';"),s.slice(0,120));
  assert.match(trimSql,/^begin;$/m);assert.match(trimSql,/^commit;$/m);
+ // "Vòng Dũng sĩ" numbers belong to no house; the fix for older databases only detaches rows still on the generated house.
+ const solo=overlay.insert.performances.filter(p=>/dũng sĩ/i.test(p.type||''));
+ assert.ok(solo.length>0);for(const p of solo)assert.equal(p.house_id,null,p.title);
+ const soloSql=fs.readFileSync(new URL('../supabase/06_tiet_muc_dung_si.sql',import.meta.url),'utf8');
+ const soloUpdates=soloSql.split('\n').filter(l=>l.startsWith('update '));
+ assert.equal(soloUpdates.length,solo.length);
+ for(const s of soloUpdates)assert.match(s,/^update public\.performances set house_id = null where .+ and house_id = \(select id from public\.houses where .+\);$/);
  // Fan-made English versions appended after the original lyrics are not imported.
  for(const x of overlay.patch.performances.filter(x=>x.lyrics))assert.ok(!/Engsub|English Singable|English translation|Fan-made English|bản Tiếng Anh/i.test(x.lyrics),'English version left in performance '+x.id);
  const updates=statements.filter(s=>s.startsWith('update ')&&!s.includes(" = regexp_replace(")&&!isRename(s)); // 0. newline fix is not a fill

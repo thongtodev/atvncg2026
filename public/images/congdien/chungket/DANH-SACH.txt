@@ -2,118 +2,118 @@
 Đường dẫn lưu trong dữ liệu: images/congdien/chungket/<thư mục>/<tên file>
 
 nha/  (4 file)
-  [~] lien-minh-khai-hoan.webp   — Liên Minh Khải Hoàn
-  [~] lien-minh-ky-tich.webp   — Liên Minh Kỳ Tích
-  [~] lien-minh-tro-lai.webp   — Liên Minh Trở Lại
-  [~] gia-toc-anh-tai.webp   — Gia tộc anh tài
+  [x] lien-minh-khai-hoan.webp   — Liên Minh Khải Hoàn
+  [x] lien-minh-ky-tich.webp   — Liên Minh Kỳ Tích
+  [x] lien-minh-tro-lai.webp   — Liên Minh Trở Lại
+  [x] gia-toc-anh-tai.webp   — Gia tộc anh tài
 
 tietmuc/  (10 file)
-  [~] tron-tim.webp   — Trốn Tìm
-  [~] bau-troi-moi.webp   — Bầu Trời Mới
-  [~] em-toi.webp   — Em Tôi
-  [~] com-nha.webp   — Cơm Nhà
-  [~] 60-nam-cuoc-doi.webp   — 60 Năm Cuộc Đời
-  [~] toc-ngan.webp   — Tóc ngắn
-  [~] ngau-det.webp   — Ngầu đét
-  [~] thang-hoa.webp   — Thăng hoa
-  [~] mua-he-ruc-ro-nam-ay.webp   — Mùa hè rực rỡ năm ấy
-  [~] hoa-tam.webp   — Hỏa tâm
+  [x] tron-tim.webp   — Trốn Tìm
+  [x] bau-troi-moi.webp   — Bầu Trời Mới
+  [x] em-toi.webp   — Em Tôi
+  [x] com-nha.webp   — Cơm Nhà
+  [x] 60-nam-cuoc-doi.webp   — 60 Năm Cuộc Đời
+  [x] toc-ngan.webp   — Tóc ngắn
+  [x] ngau-det.webp   — Ngầu đét
+  [x] thang-hoa.webp   — Thăng hoa
+  [x] mua-he-ruc-ro-nam-ay.webp   — Mùa hè rực rỡ năm ấy
+  [x] hoa-tam.webp   — Hỏa tâm
 
 thanhvien/  (94 file)
-  [~] tron-tim-huynh-lap.webp   — Huỳnh Lập · Trốn Tìm
-  [~] tron-tim-osad.webp   — OSAD · Trốn Tìm
-  [~] bau-troi-moi-thanh-duy.webp   — Thanh Duy · Bầu Trời Mới
-  [~] bau-troi-moi-mew-amazing.webp   — Mew Amazing · Bầu Trời Mới
-  [~] em-toi-thanh-duy.webp   — Thanh Duy · Em Tôi
-  [~] em-toi-tho-da-lab.webp   — Thỏ (Da LAB) · Em Tôi
-  [~] em-toi-hoang-ton.webp   — Hoàng Tôn · Em Tôi
-  [~] em-toi-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Em Tôi
-  [~] em-toi-cheng.webp   — Cheng · Em Tôi
-  [~] em-toi-14-casper.webp   — 14 Casper · Em Tôi
-  [~] com-nha-thai-vg.webp   — Thái VG · Cơm Nhà
-  [~] com-nha-thom-da-lab.webp   — Thơm (Da LAB) · Cơm Nhà
-  [~] com-nha-dong-hung.webp   — Đông Hùng · Cơm Nhà
-  [~] com-nha-toki-thanh-tho.webp   — Toki Thành Thỏ · Cơm Nhà
-  [~] com-nha-its-charles.webp   — It's CHARLES. · Cơm Nhà
-  [~] 60-nam-cuoc-doi-trinh-thang-binh.webp   — Trịnh Thăng Bình · 60 Năm Cuộc Đời
-  [~] 60-nam-cuoc-doi-mew-amazing.webp   — Mew Amazing · 60 Năm Cuộc Đời
-  [~] 60-nam-cuoc-doi-bb-tran.webp   — BB Trần · 60 Năm Cuộc Đời
-  [~] 60-nam-cuoc-doi-duy-khanh.webp   — Duy Khánh · 60 Năm Cuộc Đời
-  [~] 60-nam-cuoc-doi-ko.webp   — K.O · 60 Năm Cuộc Đời
-  [~] 60-nam-cuoc-doi-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · 60 Năm Cuộc Đời
-  [~] toc-ngan-jun-pham.webp   — Jun Phạm · Tóc ngắn
-  [~] toc-ngan-hoang-rob.webp   — Hoàng Rob · Tóc ngắn
-  [~] toc-ngan-huynh-lap.webp   — Huỳnh Lập · Tóc ngắn
-  [~] toc-ngan-hoang-dung.webp   — Hoàng Dũng · Tóc ngắn
-  [~] toc-ngan-osad.webp   — OSAD · Tóc ngắn
-  [~] toc-ngan-ho-dong-quan.webp   — Hồ Đông Quan · Tóc ngắn
-  [~] toc-ngan-ha-an-huy.webp   — Hà An Huy · Tóc ngắn
-  [~] ngau-det-tho-da-lab.webp   — Thỏ (Da LAB) · Ngầu đét
-  [~] ngau-det-thanh-duy.webp   — Thanh Duy · Ngầu đét
-  [~] ngau-det-trinh-thang-binh.webp   — Trịnh Thăng Bình · Ngầu đét
-  [~] ngau-det-hoang-ton.webp   — Hoàng Tôn · Ngầu đét
-  [~] ngau-det-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Ngầu đét
-  [~] ngau-det-mew-amazing.webp   — Mew Amazing · Ngầu đét
-  [~] ngau-det-bb-tran.webp   — BB Trần · Ngầu đét
-  [~] ngau-det-cheng.webp   — Cheng · Ngầu đét
-  [~] ngau-det-duy-khanh.webp   — Duy Khánh · Ngầu đét
-  [~] ngau-det-ko.webp   — K.O · Ngầu đét
-  [~] ngau-det-14-casper.webp   — 14 Casper · Ngầu đét
-  [~] ngau-det-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Ngầu đét
-  [~] thang-hoa-thai-vg.webp   — Thái VG · Thăng hoa
-  [~] thang-hoa-thom-da-lab.webp   — Thơm (Da LAB) · Thăng hoa
-  [~] thang-hoa-jun-pham.webp   — Jun Phạm · Thăng hoa
-  [~] thang-hoa-hoang-rob.webp   — Hoàng Rob · Thăng hoa
-  [~] thang-hoa-huynh-lap.webp   — Huỳnh Lập · Thăng hoa
-  [~] thang-hoa-dong-hung.webp   — Đông Hùng · Thăng hoa
-  [~] thang-hoa-toki-thanh-tho.webp   — Toki Thành Thỏ · Thăng hoa
-  [~] thang-hoa-its-charles.webp   — It's CHARLES. · Thăng hoa
-  [~] thang-hoa-hoang-dung.webp   — Hoàng Dũng · Thăng hoa
-  [~] thang-hoa-osad.webp   — OSAD · Thăng hoa
-  [~] thang-hoa-ho-dong-quan.webp   — Hồ Đông Quan · Thăng hoa
-  [~] thang-hoa-ha-an-huy.webp   — Hà An Huy · Thăng hoa
-  [~] mua-he-ruc-ro-nam-ay-nguyen-van-chung.webp   — Nguyễn Văn Chung · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-dai-nghia.webp   — Đại Nghĩa · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-phung-minh-cuong.webp   — Phùng Minh Cương · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-neko-le.webp   — Neko Lê · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-le-xuan-tien.webp   — Lê Xuân Tiền · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-thuan-nguyen.webp   — Thuận Nguyễn · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-tung-mint.webp   — Tùng Mint · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-will.webp   — Will · Mùa hè rực rỡ năm ấy
-  [~] mua-he-ruc-ro-nam-ay-vuong-anh-tu.webp   — Vương Anh Tú · Mùa hè rực rỡ năm ấy
-  [~] hoa-tam-dai-nghia.webp   — Đại Nghĩa · Hỏa tâm
-  [~] hoa-tam-dung-dt.webp   — Dũng DT · Hỏa tâm
-  [~] hoa-tam-nguyen-van-chung.webp   — Nguyễn Văn Chung · Hỏa tâm
-  [~] hoa-tam-thai-vg.webp   — Thái VG · Hỏa tâm
-  [~] hoa-tam-tung-mint.webp   — Tùng Mint · Hỏa tâm
-  [~] hoa-tam-thanh-duy.webp   — Thanh Duy · Hỏa tâm
-  [~] hoa-tam-tho-da-lab.webp   — Thỏ (Da LAB) · Hỏa tâm
-  [~] hoa-tam-trinh-thang-binh.webp   — Trịnh Thăng Bình · Hỏa tâm
-  [~] hoa-tam-hoang-ton.webp   — Hoàng Tôn · Hỏa tâm
-  [~] hoa-tam-thom-da-lab.webp   — Thơm (Da LAB) · Hỏa tâm
-  [~] hoa-tam-jun-pham.webp   — Jun Phạm · Hỏa tâm
-  [~] hoa-tam-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Hỏa tâm
-  [~] hoa-tam-vuong-anh-tu.webp   — Vương Anh Tú · Hỏa tâm
-  [~] hoa-tam-will.webp   — Will · Hỏa tâm
-  [~] hoa-tam-mew-amazing.webp   — Mew Amazing · Hỏa tâm
-  [~] hoa-tam-neko-le.webp   — Neko Lê · Hỏa tâm
-  [~] hoa-tam-bb-tran.webp   — BB Trần · Hỏa tâm
-  [~] hoa-tam-hoang-rob.webp   — Hoàng Rob · Hỏa tâm
-  [~] hoa-tam-thuan-nguyen.webp   — Thuận Nguyễn · Hỏa tâm
-  [~] hoa-tam-huynh-lap.webp   — Huỳnh Lập · Hỏa tâm
-  [~] hoa-tam-dong-hung.webp   — Đông Hùng · Hỏa tâm
-  [~] hoa-tam-toki-thanh-tho.webp   — Toki Thành Thỏ · Hỏa tâm
-  [~] hoa-tam-its-charles.webp   — It's CHARLES. · Hỏa tâm
-  [~] hoa-tam-duy-khanh.webp   — Duy Khánh · Hỏa tâm
-  [~] hoa-tam-cheng.webp   — Cheng · Hỏa tâm
-  [~] hoa-tam-ko.webp   — K.O · Hỏa tâm
-  [~] hoa-tam-le-xuan-tien.webp   — Lê Xuân Tiền · Hỏa tâm
-  [~] hoa-tam-osad.webp   — OSAD · Hỏa tâm
-  [~] hoa-tam-14-casper.webp   — 14 Casper · Hỏa tâm
-  [~] hoa-tam-ho-dong-quan.webp   — Hồ Đông Quan · Hỏa tâm
-  [~] hoa-tam-phung-minh-cuong.webp   — Phùng Minh Cương · Hỏa tâm
-  [~] hoa-tam-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Hỏa tâm
-  [~] hoa-tam-ha-an-huy.webp   — Hà An Huy · Hỏa tâm
+  [x] tron-tim-huynh-lap.webp   — Huỳnh Lập · Trốn Tìm
+  [x] tron-tim-osad.webp   — OSAD · Trốn Tìm
+  [x] bau-troi-moi-thanh-duy.webp   — Thanh Duy · Bầu Trời Mới
+  [x] bau-troi-moi-mew-amazing.webp   — Mew Amazing · Bầu Trời Mới
+  [x] em-toi-thanh-duy.webp   — Thanh Duy · Em Tôi
+  [x] em-toi-tho-da-lab.webp   — Thỏ (Da LAB) · Em Tôi
+  [x] em-toi-hoang-ton.webp   — Hoàng Tôn · Em Tôi
+  [x] em-toi-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Em Tôi
+  [x] em-toi-cheng.webp   — Cheng · Em Tôi
+  [x] em-toi-14-casper.webp   — 14 Casper · Em Tôi
+  [x] com-nha-thai-vg.webp   — Thái VG · Cơm Nhà
+  [x] com-nha-thom-da-lab.webp   — Thơm (Da LAB) · Cơm Nhà
+  [x] com-nha-dong-hung.webp   — Đông Hùng · Cơm Nhà
+  [x] com-nha-toki-thanh-tho.webp   — Toki Thành Thỏ · Cơm Nhà
+  [x] com-nha-its-charles.webp   — It's CHARLES. · Cơm Nhà
+  [x] 60-nam-cuoc-doi-trinh-thang-binh.webp   — Trịnh Thăng Bình · 60 Năm Cuộc Đời
+  [x] 60-nam-cuoc-doi-mew-amazing.webp   — Mew Amazing · 60 Năm Cuộc Đời
+  [x] 60-nam-cuoc-doi-bb-tran.webp   — BB Trần · 60 Năm Cuộc Đời
+  [x] 60-nam-cuoc-doi-duy-khanh.webp   — Duy Khánh · 60 Năm Cuộc Đời
+  [x] 60-nam-cuoc-doi-ko.webp   — K.O · 60 Năm Cuộc Đời
+  [x] 60-nam-cuoc-doi-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · 60 Năm Cuộc Đời
+  [x] toc-ngan-jun-pham.webp   — Jun Phạm · Tóc ngắn
+  [x] toc-ngan-hoang-rob.webp   — Hoàng Rob · Tóc ngắn
+  [x] toc-ngan-huynh-lap.webp   — Huỳnh Lập · Tóc ngắn
+  [x] toc-ngan-hoang-dung.webp   — Hoàng Dũng · Tóc ngắn
+  [x] toc-ngan-osad.webp   — OSAD · Tóc ngắn
+  [x] toc-ngan-ho-dong-quan.webp   — Hồ Đông Quan · Tóc ngắn
+  [x] toc-ngan-ha-an-huy.webp   — Hà An Huy · Tóc ngắn
+  [x] ngau-det-tho-da-lab.webp   — Thỏ (Da LAB) · Ngầu đét
+  [x] ngau-det-thanh-duy.webp   — Thanh Duy · Ngầu đét
+  [x] ngau-det-trinh-thang-binh.webp   — Trịnh Thăng Bình · Ngầu đét
+  [x] ngau-det-hoang-ton.webp   — Hoàng Tôn · Ngầu đét
+  [x] ngau-det-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Ngầu đét
+  [x] ngau-det-mew-amazing.webp   — Mew Amazing · Ngầu đét
+  [x] ngau-det-bb-tran.webp   — BB Trần · Ngầu đét
+  [x] ngau-det-cheng.webp   — Cheng · Ngầu đét
+  [x] ngau-det-duy-khanh.webp   — Duy Khánh · Ngầu đét
+  [x] ngau-det-ko.webp   — K.O · Ngầu đét
+  [x] ngau-det-14-casper.webp   — 14 Casper · Ngầu đét
+  [x] ngau-det-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Ngầu đét
+  [x] thang-hoa-thai-vg.webp   — Thái VG · Thăng hoa
+  [x] thang-hoa-thom-da-lab.webp   — Thơm (Da LAB) · Thăng hoa
+  [x] thang-hoa-jun-pham.webp   — Jun Phạm · Thăng hoa
+  [x] thang-hoa-hoang-rob.webp   — Hoàng Rob · Thăng hoa
+  [x] thang-hoa-huynh-lap.webp   — Huỳnh Lập · Thăng hoa
+  [x] thang-hoa-dong-hung.webp   — Đông Hùng · Thăng hoa
+  [x] thang-hoa-toki-thanh-tho.webp   — Toki Thành Thỏ · Thăng hoa
+  [x] thang-hoa-its-charles.webp   — It's CHARLES. · Thăng hoa
+  [x] thang-hoa-hoang-dung.webp   — Hoàng Dũng · Thăng hoa
+  [x] thang-hoa-osad.webp   — OSAD · Thăng hoa
+  [x] thang-hoa-ho-dong-quan.webp   — Hồ Đông Quan · Thăng hoa
+  [x] thang-hoa-ha-an-huy.webp   — Hà An Huy · Thăng hoa
+  [x] mua-he-ruc-ro-nam-ay-nguyen-van-chung.webp   — Nguyễn Văn Chung · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-dai-nghia.webp   — Đại Nghĩa · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-phung-minh-cuong.webp   — Phùng Minh Cương · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-neko-le.webp   — Neko Lê · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-le-xuan-tien.webp   — Lê Xuân Tiền · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-thuan-nguyen.webp   — Thuận Nguyễn · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-tung-mint.webp   — Tùng Mint · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-will.webp   — Will · Mùa hè rực rỡ năm ấy
+  [x] mua-he-ruc-ro-nam-ay-vuong-anh-tu.webp   — Vương Anh Tú · Mùa hè rực rỡ năm ấy
+  [x] hoa-tam-dai-nghia.webp   — Đại Nghĩa · Hỏa tâm
+  [x] hoa-tam-dung-dt.webp   — Dũng DT · Hỏa tâm
+  [x] hoa-tam-nguyen-van-chung.webp   — Nguyễn Văn Chung · Hỏa tâm
+  [x] hoa-tam-thai-vg.webp   — Thái VG · Hỏa tâm
+  [x] hoa-tam-tung-mint.webp   — Tùng Mint · Hỏa tâm
+  [x] hoa-tam-thanh-duy.webp   — Thanh Duy · Hỏa tâm
+  [x] hoa-tam-tho-da-lab.webp   — Thỏ (Da LAB) · Hỏa tâm
+  [x] hoa-tam-trinh-thang-binh.webp   — Trịnh Thăng Bình · Hỏa tâm
+  [x] hoa-tam-hoang-ton.webp   — Hoàng Tôn · Hỏa tâm
+  [x] hoa-tam-thom-da-lab.webp   — Thơm (Da LAB) · Hỏa tâm
+  [x] hoa-tam-jun-pham.webp   — Jun Phạm · Hỏa tâm
+  [x] hoa-tam-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Hỏa tâm
+  [x] hoa-tam-vuong-anh-tu.webp   — Vương Anh Tú · Hỏa tâm
+  [x] hoa-tam-will.webp   — Will · Hỏa tâm
+  [x] hoa-tam-mew-amazing.webp   — Mew Amazing · Hỏa tâm
+  [x] hoa-tam-neko-le.webp   — Neko Lê · Hỏa tâm
+  [x] hoa-tam-bb-tran.webp   — BB Trần · Hỏa tâm
+  [x] hoa-tam-hoang-rob.webp   — Hoàng Rob · Hỏa tâm
+  [x] hoa-tam-thuan-nguyen.webp   — Thuận Nguyễn · Hỏa tâm
+  [x] hoa-tam-huynh-lap.webp   — Huỳnh Lập · Hỏa tâm
+  [x] hoa-tam-dong-hung.webp   — Đông Hùng · Hỏa tâm
+  [x] hoa-tam-toki-thanh-tho.webp   — Toki Thành Thỏ · Hỏa tâm
+  [x] hoa-tam-its-charles.webp   — It's CHARLES. · Hỏa tâm
+  [x] hoa-tam-duy-khanh.webp   — Duy Khánh · Hỏa tâm
+  [x] hoa-tam-cheng.webp   — Cheng · Hỏa tâm
+  [x] hoa-tam-ko.webp   — K.O · Hỏa tâm
+  [x] hoa-tam-le-xuan-tien.webp   — Lê Xuân Tiền · Hỏa tâm
+  [x] hoa-tam-osad.webp   — OSAD · Hỏa tâm
+  [x] hoa-tam-14-casper.webp   — 14 Casper · Hỏa tâm
+  [x] hoa-tam-ho-dong-quan.webp   — Hồ Đông Quan · Hỏa tâm
+  [x] hoa-tam-phung-minh-cuong.webp   — Phùng Minh Cương · Hỏa tâm
+  [x] hoa-tam-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Hỏa tâm
+  [x] hoa-tam-ha-an-huy.webp   — Hà An Huy · Hỏa tâm
 
 [x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
 Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.

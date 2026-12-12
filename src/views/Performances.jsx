@@ -30,7 +30,6 @@ export function Rounds({d}){
  return <Layout active="performances" bodyClass="round-page theme-yb" title={r.name}>
   <main className="round">
    <header className="programme">
-    <p className="running-head"><span>Tờ chương trình</span><span>Niên khóa 26</span></p>
     <div className={'programme__body'+(art?' programme__body--art':'')}>
     <p className="programme__mark" aria-hidden="true"><small>Đêm diễn</small><b>{roundMark(r)}</b></p>
     <div className="programme__copy">
@@ -69,7 +68,6 @@ export function House({d}){
    <header className="house-hero">
     <div className="house-hero__visual"><span className="taped"><Photo src={h.image} alt={h.name} loading="eager" className="house-hero__img"/></span></div>
     <div className="house-hero__copy">
-     <p className="running-head"><span>Tờ chương trình · {r.name}</span><span>{r.number===0?'Nhóm':'Nhà'}</span></p>
      <h1>{h.name}</h1>
      {ms.length>0&&<p className="house-hero__members">{ms.map(m=>m.stage_name).join(' · ')}</p>}
     </div>

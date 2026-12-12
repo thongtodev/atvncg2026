@@ -23,7 +23,6 @@ export default function Jokes({d}){
  return <Layout active="inside-jokes" bodyClass="jokes-page theme-yb" title="Inside Joke">
   <main className="jokes">
    <header className="jokes-hero guestbook-head">
-    <p className="running-head"><span>Lưu bút của Gai Con</span><span>Niên khóa 26</span></p>
     <h1>Inside <em>Joke</em></h1>
     <p className="jokes-hero__lede">Những câu nói, biệt danh và tình huống chỉ cần nhắc một chữ là người đang đu chương trình hiểu ngay.</p>
     <dl className="jokes-hero__stats">{stats.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>

@@ -43,6 +43,14 @@ function Social({s}){
  </External>;
 }
 
+/** One house's performance posters in a round (or those outside the artist's houses). */
+function Perfs({r,items}){
+ return <ul className="journey-perfs">{items.map(x=><li key={x.id}><Link className="journey-perf" to={performancePath(r,x)}>
+  <span className="journey-perf__img"><Photo fit thumb src={x.image} alt=""/></span>
+  <span className="journey-perf__copy"><small>{x.type}</small><strong>{x.title}</strong></span>
+ </Link></li>)}</ul>;
+}
+
 export default function Artist({d}){
  const {slug}=useParams(),a=d.artists.find(x=>x.slug===slug),rail=useRef(null);
  if(!a)return <NotFound/>;
@@ -65,7 +73,6 @@ export default function Artist({d}){
      </div>
     </div>
     <div className="dossier__page">
-     <p className="running-head"><span>Trang kỷ yếu</span><span>Niên khóa 26</span></p>
      {(badge||inFamily(d,a))&&<p className="badges">
       {inFamily(d,a)&&<Link className="badge badge--family" to="/gia-toc"><span aria-hidden="true"/>Gia tộc Anh Tài Toàn Năng</Link>}
       {badge&&<span className="badge"><span aria-hidden="true"/>{badge}</span>}
@@ -90,20 +97,19 @@ export default function Artist({d}){
    {index.length>1&&<nav className="profile-index" aria-label="Mục trong hồ sơ">{index.map(([,id,l])=><a key={id} href={'#'+id}>{l}</a>)}</nav>}
 
    {p.journey.length>0&&<section className="journey" aria-labelledby="journey-title">
-    <SectionHead kicker="Niên khóa 26" title="Hành trình chông gai" id="journey-title"/>
-    {p.journey.map(({round:r,houses,performances,score})=><article className="journey-round" key={r.id}>
+    <SectionHead title="Hành trình chông gai" id="journey-title"/>
+    {p.journey.map(({round:r,groups,loose,score})=><article className="journey-round" key={r.id}>
      <header className="journey-round__head">
       <span className="journey-round__num" aria-hidden="true">{roundMark(r)}</span>
       <div><h3>{r.name}</h3>{r.theme&&<p>{r.theme}</p>}</div>
       {score&&<dl className="journey-round__score"><div><dt>Hỏa Lực</dt><dd>{formatNumber(score.fire_score)}</dd></div><div><dt>Hạng</dt><dd>#{score.rank??'—'}</dd></div></dl>}
      </header>
      <div className="journey-round__body">
-      {houses.map(h=><Link key={h.id} className="journey-house" to={housePath(r,h)}><span className="journey-house__img"><Photo fit thumb src={h.image} alt=""/></span><span><small>{r.number===0?'Nhóm':'Nhà'}</small><strong>{h.name}</strong></span></Link>)}
-      <ul className="journey-perfs">{performances.map(x=><li key={x.id}><Link className="journey-perf" to={performancePath(r,x)}>
-       <span className="journey-perf__img"><Photo fit thumb src={x.image} alt=""/></span>
-       <span className="journey-perf__copy"><small>{x.type}</small><strong>{x.title}</strong></span>
-       <span aria-hidden="true">→</span>
-      </Link></li>)}</ul>
+      {groups.map(({house:h,performances})=><div className="journey-group" key={h.id}>
+       <Link className="journey-house" to={housePath(r,h)}><span className="journey-house__img"><Photo fit thumb src={h.image} alt=""/></span><span><small>{r.number===0?'Nhóm':'Nhà'}</small><strong>{h.name}</strong></span></Link>
+       {performances.length>0&&<Perfs r={r} items={performances}/>}
+      </div>)}
+      {loose.length>0&&<Perfs r={r} items={loose}/>}
      </div>
     </article>)}
    </section>}
@@ -128,7 +134,7 @@ export default function Artist({d}){
    <Chart series={p.series}/>
 
    {p.jokes.length>0&&<section className="profile-jokes" aria-labelledby="pj-title">
-    <SectionHead kicker="Lưu bút" title="Inside Joke" id="pj-title"><Link className="text-link" to={'/inside-joke?anh-tai='+a.slug}>Xem tất cả →</Link></SectionHead>
+    <SectionHead title="Inside Joke" id="pj-title"><Link className="text-link" to={'/inside-joke?anh-tai='+a.slug}>Xem tất cả →</Link></SectionHead>
     <ul className="quote-grid">{p.jokes.map(j=><li key={j.id} className="quote">
      <blockquote>{quoteText(j.joke)}</blockquote>
      {j.context&&<p>{j.context}</p>}
@@ -138,7 +144,7 @@ export default function Artist({d}){
 
    <div className="profile-split">
     <section aria-labelledby="ach-title">
-     <SectionHead kicker="Hành trình nghệ thuật" title="Thành tựu" id="ach-title"/>
+     <SectionHead title="Thành tựu" id="ach-title"/>
      <ol className="timeline">
       {p.achievements.map(x=><li key={x.id}>
        <span className="timeline__year">{x.year||'—'}</span>
@@ -148,7 +154,7 @@ export default function Artist({d}){
      {!p.achievements.length&&<p className="empty">Đang cập nhật.</p>}
     </section>
     <section aria-labelledby="works-title">
-     <SectionHead kicker="Dấu ấn" title="Tác phẩm nổi bật" id="works-title"/>
+     <SectionHead title="Tác phẩm nổi bật" id="works-title"/>
      <ol className="works">
       {p.works.map(x=><li key={x.id}><External className="work" href={x.source_url||'https://www.youtube.com/results?search_query='+encodeURIComponent(a.stage_name+' '+x.title)}>
        <span className="work__copy"><small>{x.type}</small><strong>{x.title}</strong>{x.note&&<em>{x.note}</em>}</span>

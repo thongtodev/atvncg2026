@@ -6929,7 +6929,7 @@ on conflict (performance_id, artist_id) do nothing;
 update public.artist_performance set image = 'images/congdien/congdien4/thanhvien/tren-dat-minh-thai-le-minh-hieu.webp'
 where performance_id = (select id from public.performances where performance_round_id = (select id from public.performance_rounds where number = 4) and slug = 'tren-dat-minh') and artist_id = (select id from public.artists where slug = 'thai-le-minh-hieu') and image = 'images/congdien/congdien4/thanhvien/thanh-giong-thai-le-minh-hieu.webp';
 insert into public.performances (performance_round_id, house_id, title, slug, type, youtube_url, karaoke_url, group_score, sort_order)
-select (select id from public.performance_rounds where number = 4), (select id from public.houses where performance_round_id = (select id from public.performance_rounds where number = 4) and slug = 'lien-minh-nguyen-to-my-man'), 'Đại Khải Hoàn', 'dai-khai-hoan', 'Vòng Dũng sĩ', 'https://youtu.be/j7_nNGy80GE?si=VtQ4i0YTLEDuU-7Y', 'https://youtu.be/4xo74193Tis?si=YIEnYJ-7KMs-6K70', 1330, 7
+select (select id from public.performance_rounds where number = 4), null, 'Đại Khải Hoàn', 'dai-khai-hoan', 'Vòng Dũng sĩ', 'https://youtu.be/j7_nNGy80GE?si=VtQ4i0YTLEDuU-7Y', 'https://youtu.be/4xo74193Tis?si=YIEnYJ-7KMs-6K70', 1330, 7
 where not exists (select 1 from public.performances where performance_round_id = (select id from public.performance_rounds where number = 4) and slug = 'dai-khai-hoan');
 insert into public.artist_performance (performance_id, artist_id, sort_order)
 select (select id from public.performances where performance_round_id = (select id from public.performance_rounds where number = 4) and slug = 'dai-khai-hoan'), a.id, 1 from public.artists a where a.slug = 'osad'

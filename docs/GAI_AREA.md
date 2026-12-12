@@ -57,3 +57,6 @@ SQL chỉ điền khi cột `image` đang trống: ảnh đã đổi trong admin
 ### Bản dịch tiếng Anh trong lời bài hát (12/2026)
 Một số ô LYRICS trong sheet có thêm bản dịch tiếng Anh do fan làm, nối sau lời gốc và mở đầu bằng dòng ghi công ("Engsub by…", "English Singable Adaptation…", "… bản Tiếng Anh", "Title: …"), đôi khi có đường kẻ `____` phía trước. `withoutEnglishVersion` trong `scripts/import-gai-area.mjs` cắt từ dòng đó tới hết, nên chỉ lời gốc được nhập. Các câu tiếng Anh vốn nằm trong bài gốc vẫn giữ. Hiện có 10 bài bị cắt.
 File riêng `supabase/05_lyrics_bo_ban_tieng_anh.sql` (chạy sau `04_import.sql`) sửa database đã nhập trước đó, nhưng chỉ sửa khi `lyrics` vẫn y nguyên bản nhập cũ. Lời đã sửa trong admin không bị đụng. Snapshot `public/gai-area/data/lyrics.json` vẫn giữ nguyên bản đầy đủ của sheet.
+
+### Tiết mục Vòng Dũng sĩ (12/2026)
+Tiết mục loại "Vòng Dũng sĩ" (hiện có Đại Khải Hoàn, Công diễn 4) là sân khấu riêng của Anh Tài, không thuộc nhà nào. Script nhập để `house_id` trống cho các tiết mục này, nên chúng hiện ở mục "Tiết mục cá nhân & nhóm" của trang công diễn. Database nhập trước đó cần chạy `supabase/06_tiet_muc_dung_si.sql` (sau `04_import.sql`). File này chỉ bỏ gán nhà khi tiết mục vẫn gắn đúng nhà do lần nhập trước tạo.

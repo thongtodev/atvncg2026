@@ -4580,7 +4580,7 @@
    {
     "id": 78,
     "performance_round_id": 5,
-    "house_id": 33,
+    "house_id": null,
     "title": "Đại Khải Hoàn",
     "slug": "dai-khai-hoan",
     "type": "Vòng Dũng sĩ",

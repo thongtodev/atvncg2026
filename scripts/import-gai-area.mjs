@@ -199,6 +199,7 @@ const withoutEnglishVersion = text => {
   return clean(lines.slice(0, cut).join('\n')) || null;
 };
 const lyricsTrim = []; // written to supabase/05_lyrics_bo_ban_tieng_anh.sql
+const soloFix = []; // written to supabase/06_tiet_muc_dung_si.sql
 for (const r of sheet('lyrics').filter(r => r.group_name !== 'Fanchant')) {
   const full = val(r, 'LYRICS'), lyrics = withoutEnglishVersion(full);
   for (const p of perfByTitle.get(norm(val(r, 'TÊN BÀI') || r.title)) || []) {
@@ -337,6 +338,8 @@ on conflict (house_id, artist_id) do nothing;`);
   const title = themed ? lines[1] : lines[0].replace(/^Chủ đề:\s*/i, '');
   const type = b.stage ? clean(b.stage).split('\n')[0].replace(/\s*\(.*$/, '').trim() : 'Công diễn';
   const slug = uniqueSlug(rd.id, slugify(title));
+  // "Vòng Dũng sĩ" numbers are each artist's own stage, not the house's: they stay outside every house.
+  const solo = /dũng sĩ/i.test(type);
   const legacy = themed ? { title: lines[0].replace(/^Chủ đề:\s*/i, ''), slug: null } : null;
   if (legacy) {
     legacy.slug = slugify(legacy.title);
@@ -347,12 +350,14 @@ on conflict (house_id, artist_id) do nothing;`);
 where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(legacy.slug)} and title = ${q(legacy.title)}
   and not exists (select 1 from public.performances where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(slug)});`);
   }
-  const perf = { id: nextId(all('performances')), performance_round_id: rd.id, house_id: house.id, title, slug, type, image: null, youtube_url: b.youtube, karaoke_url: b.karaoke, facebook_url: null, aired_at: null, sort_order: all('performances').filter(p => p.performance_round_id === rd.id).length + 1, group_score: b.score };
+  const perf = { id: nextId(all('performances')), performance_round_id: rd.id, house_id: solo ? null : house.id, title, slug, type, image: null, youtube_url: b.youtube, karaoke_url: b.karaoke, facebook_url: null, aired_at: null, sort_order: all('performances').filter(p => p.performance_round_id === rd.id).length + 1, group_score: b.score };
   insert.performances.push(perf);
   sql.push(`insert into public.performances (performance_round_id, house_id, title, slug, type, youtube_url, karaoke_url, group_score, sort_order)
-select ${roundSql(b.round.number)}, ${houseSql}, ${q(title)}, ${q(slug)}, ${q(type)}, ${q(b.youtube)}, ${q(b.karaoke)}, ${lit('integer', typed('integer', b.score))}, ${lit('integer', perf.sort_order)}
+select ${roundSql(b.round.number)}, ${solo ? 'null' : houseSql}, ${q(title)}, ${q(slug)}, ${q(type)}, ${q(b.youtube)}, ${q(b.karaoke)}, ${lit('integer', typed('integer', b.score))}, ${lit('integer', perf.sort_order)}
 where not exists (select 1 from public.performances where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(slug)})${legacy ? `
   and not exists (select 1 from public.performances where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(legacy.slug)})` : ''};`);
+  // Rows an earlier import attached to the house are detached only while they still point at that generated house.
+  if (solo) soloFix.push(`update public.performances set house_id = null where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(slug)} and house_id = ${houseSql};`);
   const perfSql = `(select id from public.performances where performance_round_id = ${roundSql(b.round.number)} and slug = ${q(slug)})`;
   b.members.forEach((a, i) => {
     insert.artist_performance.push({ id: nextId(all('artist_performance')), performance_id: perf.id, artist_id: a.id, image: null, sort_order: i + 1 });
@@ -471,4 +476,13 @@ ${lyricsTrim.join('\n')}
 
 commit;
 `);
-console.log('inserted', counts, 'patched', patched, 'lyrics trimmed', lyricsTrim.length);
+fs.writeFileSync(new URL('supabase/06_tiet_muc_dung_si.sql', root),
+  `-- 06_tiet_muc_dung_si.sql — sinh bởi scripts/import-gai-area.mjs, không sửa tay.
+-- Tiết mục "Vòng Dũng sĩ" (${soloFix.length}) là sân khấu riêng của Anh Tài, không thuộc nhà nào: bỏ gán nhà mà lần nhập trước đã đặt.
+-- Chỉ sửa khi tiết mục vẫn gắn đúng nhà do lần nhập trước tạo; nhà đã đổi trong admin không bị đụng. Chạy lại an toàn. Chạy sau 04_import.sql.
+begin;
+${soloFix.join('\n')}
+
+commit;
+`);
+console.log('inserted', counts, 'patched', patched, 'lyrics trimmed', lyricsTrim.length, 'solo fixed', soloFix.length);
