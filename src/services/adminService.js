@@ -1,0 +1,3 @@
+import {supabase} from './supabase.js';
+export async function isAdmin(){if(!supabase)return false;const {data,error}=await supabase.rpc('atv_is_admin');if(error)throw error;return data===true}
+export async function uploadImage(file){if(!supabase)throw Error('Chưa cấu hình Supabase');if(!['image/jpeg','image/png','image/webp','image/gif'].includes(file.type)||file.size>10*1024*1024)throw Error('Chỉ nhận JPG, PNG, WEBP, GIF tối đa 10 MB');const ext={'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/gif':'gif'}[file.type],path=crypto.randomUUID()+'.'+ext;const {error}=await supabase.storage.from('atv-media').upload(path,file,{contentType:file.type,upsert:false});if(error)throw error;return supabase.storage.from('atv-media').getPublicUrl(path).data.publicUrl}

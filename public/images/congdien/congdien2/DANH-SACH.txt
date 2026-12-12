@@ -1,0 +1,59 @@
+Ảnh Công diễn 2 — tên file chuẩn (WebP, giữ đúng tên).
+Đường dẫn lưu trong dữ liệu: images/congdien/congdien2/<thư mục>/<tên file>
+
+nha/  (4 file)
+  [x] nha-tham-hiem.webp   — Nhà Thám Hiểm
+  [x] nha-chien-ma.webp   — Nhà Chiến Mã
+  [x] nha-hien-nhien.webp   — Nhà Hiển Nhiên
+  [x] nha-long-ma.webp   — Nhà Long Mã
+
+tietmuc/  (10 file)
+  [x] gia-tu-di-vang.webp   — Giã Từ Dĩ Vãng
+  [x] giot-nang-ben-them.webp   — Giọt Nắng Bên Thềm
+  [x] sao-phai-xoan.webp   — Sao Phải Xoắn
+  [x] em-chi-im-lang.webp   — Em Chỉ Im Lặng
+  [x] anh-sang-cua-doi-toi.webp   — Ánh Sáng Của Đời Tôi
+  [x] truoc-khi-em-ton-tai.webp   — Trước Khi Em Tồn Tại
+  [x] nguoi-ve-noi-dau.webp   — Người Về Nơi Đâu
+  [x] chim-sao-ngay-xua.webp   — Chim Sáo Ngày Xưa
+  [x] moi-buon-sang-choi.webp   — Mời Buồn Sang Chơi
+  [x] tan-bien.webp   — Tan Biến
+
+thanhvien/  (33 file)
+  [x] gia-tu-di-vang-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Giã Từ Dĩ Vãng
+  [x] giot-nang-ben-them-ha-an-huy.webp   — Hà An Huy · Giọt Nắng Bên Thềm
+  [x] sao-phai-xoan-ko.webp   — K.O · Sao Phải Xoắn
+  [x] sao-phai-xoan-osad.webp   — OSAD · Sao Phải Xoắn
+  [x] sao-phai-xoan-ho-dong-quan.webp   — Hồ Đông Quan · Sao Phải Xoắn
+  [x] em-chi-im-lang-ha-an-huy.webp   — Hà An Huy · Em Chỉ Im Lặng
+  [x] em-chi-im-lang-trinh-thang-binh.webp   — Trịnh Thăng Bình · Em Chỉ Im Lặng
+  [x] em-chi-im-lang-thuan-nguyen.webp   — Thuận Nguyễn · Em Chỉ Im Lặng
+  [x] em-chi-im-lang-phung-minh-cuong.webp   — Phùng Minh Cương · Em Chỉ Im Lặng
+  [x] anh-sang-cua-doi-toi-thai-vg.webp   — Thái VG · Ánh Sáng Của Đời Tôi
+  [x] anh-sang-cua-doi-toi-jun-pham.webp   — Jun Phạm · Ánh Sáng Của Đời Tôi
+  [x] anh-sang-cua-doi-toi-hoang-rob.webp   — Hoàng Rob · Ánh Sáng Của Đời Tôi
+  [x] anh-sang-cua-doi-toi-hoang-dung.webp   — Hoàng Dũng · Ánh Sáng Của Đời Tôi
+  [x] truoc-khi-em-ton-tai-huynh-lap.webp   — Huỳnh Lập · Trước Khi Em Tồn Tại
+  [x] truoc-khi-em-ton-tai-neko-le.webp   — Neko Lê · Trước Khi Em Tồn Tại
+  [x] truoc-khi-em-ton-tai-cheng.webp   — Cheng · Trước Khi Em Tồn Tại
+  [x] truoc-khi-em-ton-tai-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Trước Khi Em Tồn Tại
+  [x] nguoi-ve-noi-dau-tho-da-lab.webp   — Thỏ (Da LAB) · Người Về Nơi Đâu
+  [x] nguoi-ve-noi-dau-hoang-ton.webp   — Hoàng Tôn · Người Về Nơi Đâu
+  [x] nguoi-ve-noi-dau-thom-da-lab.webp   — Thơm (Da LAB) · Người Về Nơi Đâu
+  [x] nguoi-ve-noi-dau-le-xuan-tien.webp   — Lê Xuân Tiền · Người Về Nơi Đâu
+  [x] chim-sao-ngay-xua-dai-nghia.webp   — Đại Nghĩa · Chim Sáo Ngày Xưa
+  [x] chim-sao-ngay-xua-nguyen-van-chung.webp   — Nguyễn Văn Chung · Chim Sáo Ngày Xưa
+  [x] chim-sao-ngay-xua-thanh-duy.webp   — Thanh Duy · Chim Sáo Ngày Xưa
+  [x] chim-sao-ngay-xua-bb-tran.webp   — BB Trần · Chim Sáo Ngày Xưa
+  [x] moi-buon-sang-choi-tung-mint.webp   — Tùng Mint · Mời Buồn Sang Chơi
+  [x] moi-buon-sang-choi-mew-amazing.webp   — Mew Amazing · Mời Buồn Sang Chơi
+  [x] moi-buon-sang-choi-dong-hung.webp   — Đông Hùng · Mời Buồn Sang Chơi
+  [x] moi-buon-sang-choi-its-charles.webp   — It's CHARLES. · Mời Buồn Sang Chơi
+  [x] tan-bien-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Tan Biến
+  [x] tan-bien-will.webp   — Will · Tan Biến
+  [x] tan-bien-toki-thanh-tho.webp   — Toki Thành Thỏ · Tan Biến
+  [x] tan-bien-duy-khanh.webp   — Duy Khánh · Tan Biến
+
+[x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
+Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.
+Thành viên nhà dùng chung ảnh nhà (nha/), giống Công 1–2.

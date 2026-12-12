@@ -1,0 +1,30 @@
+{
+  "name": "atvncg2026",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "predev": "node scripts/make-thumbs.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/make-thumbs.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "thumbs": "node scripts/make-thumbs.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.49.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "sharp": "^0.34.5",
+    "vite": "5.4.14"
+  }
+}

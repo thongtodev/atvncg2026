@@ -1,0 +1,72 @@
+Ảnh Công diễn 5 — tên file chuẩn (WebP, giữ đúng tên).
+Đường dẫn lưu trong dữ liệu: images/congdien/congdien5/<thư mục>/<tên file>
+
+nha/  (4 file)
+  [~] nha-luc-lac.webp   — Nhà Lục Lạc
+  [~] nha-hao-mon.webp   — Nhà Hào Môn
+  [~] nha-thang-hoa.webp   — Nhà Thăng Hoa
+  [~] nha-lay-lung.webp   — Nhà Lẫy Lừng
+
+tietmuc/  (8 file)
+  [~] chuyen-chang-co-don.webp   — Chuyện Chàng Cô Đơn
+  [~] loi-tai-mua.webp   — Lỗi Tại Mưa
+  [~] cam-on-tinh-yeu-toi.webp   — Cảm Ơn Tình Yêu Tôi
+  [~] xinh.webp   — Xinh
+  [~] tim-lai.webp   — Tìm Lại
+  [~] co-khi.webp   — Có Khi
+  [~] nhu-ngay-dau.webp   — Như Ngày Đầu
+  [~] va-toi-cung-yeu-em.webp   — Và Tôi Cũng Yêu Em
+
+thanhvien/  (48 file)
+  [~] chuyen-chang-co-don-will.webp   — Will · Chuyện Chàng Cô Đơn
+  [~] chuyen-chang-co-don-tho-da-lab.webp   — Thỏ (Da LAB) · Chuyện Chàng Cô Đơn
+  [~] chuyen-chang-co-don-thanh-duy.webp   — Thanh Duy · Chuyện Chàng Cô Đơn
+  [~] chuyen-chang-co-don-cheng.webp   — Cheng · Chuyện Chàng Cô Đơn
+  [~] chuyen-chang-co-don-ko.webp   — K.O · Chuyện Chàng Cô Đơn
+  [~] chuyen-chang-co-don-duy-khanh.webp   — Duy Khánh · Chuyện Chàng Cô Đơn
+  [~] loi-tai-mua-mew-amazing.webp   — Mew Amazing · Lỗi Tại Mưa
+  [~] loi-tai-mua-bb-tran.webp   — BB Trần · Lỗi Tại Mưa
+  [~] loi-tai-mua-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Lỗi Tại Mưa
+  [~] loi-tai-mua-hoang-ton.webp   — Hoàng Tôn · Lỗi Tại Mưa
+  [~] loi-tai-mua-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Lỗi Tại Mưa
+  [~] loi-tai-mua-trinh-thang-binh.webp   — Trịnh Thăng Bình · Lỗi Tại Mưa
+  [~] cam-on-tinh-yeu-toi-osad.webp   — OSAD · Cảm Ơn Tình Yêu Tôi
+  [~] cam-on-tinh-yeu-toi-ha-an-huy.webp   — Hà An Huy · Cảm Ơn Tình Yêu Tôi
+  [~] cam-on-tinh-yeu-toi-dong-hung.webp   — Đông Hùng · Cảm Ơn Tình Yêu Tôi
+  [~] cam-on-tinh-yeu-toi-thuan-nguyen.webp   — Thuận Nguyễn · Cảm Ơn Tình Yêu Tôi
+  [~] cam-on-tinh-yeu-toi-hoang-dung.webp   — Hoàng Dũng · Cảm Ơn Tình Yêu Tôi
+  [~] cam-on-tinh-yeu-toi-hoang-rob.webp   — Hoàng Rob · Cảm Ơn Tình Yêu Tôi
+  [~] xinh-huynh-lap.webp   — Huỳnh Lập · Xinh
+  [~] xinh-thom-da-lab.webp   — Thơm (Da LAB) · Xinh
+  [~] xinh-its-charles.webp   — It's CHARLES. · Xinh
+  [~] xinh-ho-dong-quan.webp   — Hồ Đông Quan · Xinh
+  [~] xinh-jun-pham.webp   — Jun Phạm · Xinh
+  [~] xinh-thai-vg.webp   — Thái VG · Xinh
+  [~] tim-lai-mew-amazing.webp   — Mew Amazing · Tìm Lại
+  [~] tim-lai-bb-tran.webp   — BB Trần · Tìm Lại
+  [~] tim-lai-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Tìm Lại
+  [~] tim-lai-hoang-ton.webp   — Hoàng Tôn · Tìm Lại
+  [~] tim-lai-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Tìm Lại
+  [~] tim-lai-trinh-thang-binh.webp   — Trịnh Thăng Bình · Tìm Lại
+  [~] co-khi-will.webp   — Will · Có Khi
+  [~] co-khi-tho-da-lab.webp   — Thỏ (Da LAB) · Có Khi
+  [~] co-khi-thanh-duy.webp   — Thanh Duy · Có Khi
+  [~] co-khi-cheng.webp   — Cheng · Có Khi
+  [~] co-khi-ko.webp   — K.O · Có Khi
+  [~] co-khi-duy-khanh.webp   — Duy Khánh · Có Khi
+  [~] nhu-ngay-dau-huynh-lap.webp   — Huỳnh Lập · Như Ngày Đầu
+  [~] nhu-ngay-dau-thom-da-lab.webp   — Thơm (Da LAB) · Như Ngày Đầu
+  [~] nhu-ngay-dau-its-charles.webp   — It's CHARLES. · Như Ngày Đầu
+  [~] nhu-ngay-dau-ho-dong-quan.webp   — Hồ Đông Quan · Như Ngày Đầu
+  [~] nhu-ngay-dau-jun-pham.webp   — Jun Phạm · Như Ngày Đầu
+  [~] nhu-ngay-dau-thai-vg.webp   — Thái VG · Như Ngày Đầu
+  [~] va-toi-cung-yeu-em-osad.webp   — OSAD · Và Tôi Cũng Yêu Em
+  [~] va-toi-cung-yeu-em-ha-an-huy.webp   — Hà An Huy · Và Tôi Cũng Yêu Em
+  [~] va-toi-cung-yeu-em-dong-hung.webp   — Đông Hùng · Và Tôi Cũng Yêu Em
+  [~] va-toi-cung-yeu-em-thuan-nguyen.webp   — Thuận Nguyễn · Và Tôi Cũng Yêu Em
+  [~] va-toi-cung-yeu-em-hoang-dung.webp   — Hoàng Dũng · Và Tôi Cũng Yêu Em
+  [~] va-toi-cung-yeu-em-hoang-rob.webp   — Hoàng Rob · Và Tôi Cũng Yêu Em
+
+[x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
+Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.
+Thành viên nhà dùng chung ảnh nhà (nha/), giống Công 1–2.

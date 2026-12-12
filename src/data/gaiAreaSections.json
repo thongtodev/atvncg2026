@@ -1,0 +1,196 @@
+[
+  {
+    "id": "gioi-thieu",
+    "name": "GIỚI THIỆU",
+    "count": 182,
+    "images": 7,
+    "groups": [
+      "Mục lục và bản tin",
+      "Hướng dẫn"
+    ]
+  },
+  {
+    "id": "nhat-ky",
+    "name": "NHẬT KÝ CHÔNG GAI",
+    "count": 9,
+    "images": 0,
+    "groups": [
+      "Nhật ký"
+    ]
+  },
+  {
+    "id": "hanh-trinh",
+    "name": "HÀNH TRÌNH CÔNG DIỄN",
+    "count": 555,
+    "images": 52,
+    "groups": [
+      "Tổng hợp tiết mục",
+      "Công diễn hội ngộ",
+      "Công diễn 1",
+      "Công diễn 2",
+      "Công diễn 3",
+      "Công diễn 4",
+      "Công diễn 5",
+      "Chung kết"
+    ]
+  },
+  {
+    "id": "calendar",
+    "name": "GAI CONS CALENDAR",
+    "count": 9,
+    "images": 0,
+    "groups": [
+      "Thông báo & nội dung"
+    ]
+  },
+  {
+    "id": "tram-thong-tin",
+    "name": "TRẠM THÔNG TIN ANH TÀI",
+    "count": 94,
+    "images": 0,
+    "groups": [
+      "Hồ sơ & kênh Anh Tài",
+      "Broadcast nhóm / duo"
+    ]
+  },
+  {
+    "id": "inside-joke",
+    "name": "INSIDE JOKE",
+    "count": 440,
+    "images": 0,
+    "groups": [
+      "Trong chương trình",
+      "Cộng đồng",
+      "Điểm nhấn các tập",
+      "Biệt danh & fandom",
+      "Câu hỏi khó"
+    ]
+  },
+  {
+    "id": "san-cup",
+    "name": "BIỆT ĐỘI SĂN CÚP",
+    "count": 73,
+    "images": 0,
+    "groups": [
+      "Giải thưởng & bình chọn"
+    ]
+  },
+  {
+    "id": "full-content",
+    "name": "FULL CONTENT",
+    "count": 1246,
+    "images": 0,
+    "groups": [
+      "TẬP CHÍNH - WHY CALL ME BY FIRE?",
+      "REACTION - KAKA TÚC XÁ",
+      "VLOG LUYỆN TẬP CỦA CÁC ANH TÀI",
+      "RECAP HÀNH TRÌNH CỦA \nCÁC ANH TÀI Ở ATVNCG 2026",
+      "THE MAKING OF...",
+      "LIVE TIKTOK / IG / STATIONHEAD / YOUTUBE",
+      "LIVE NHÃN HÀNG",
+      "SỰ KIỆN PHÁT SÓNG TRỰC TIẾP\n(SHOPEE ĐẢO HOA HẬU có bảng riêng nha)",
+      "DỰ ÁN/SẢN PHẨM ÂM NHẠC CỦA CÁC ANH TÀI",
+      "DỰ ÁN PHIM CỦA CÁC ANH TÀI",
+      "CHƯƠNG TRÌNH CỦA YEAH1",
+      "CHƯƠNG TRÌNH KẾT HỢP VỚI YEAH1",
+      "VTV",
+      "HTV",
+      "THVL",
+      "VIETNAM TODAY",
+      "QPVN",
+      "CHƯƠNG TRÌNH ÂM NHẠC KẾT HỢP",
+      "SHOW SHOPEE",
+      "SHOW THỰC TẾ",
+      "BÁO CHÍ",
+      "TALKSHOW KHÁC",
+      "TVC SERIES",
+      "FAN CAM PHÒNG TRÀ / ĐÊM NHẠC NGOÀI TRỜI / KỊCH",
+      "FANCAM CỦA EVENT",
+      "FANMEETING/FANCON/CONCERT NHÓM/CÁ NHÂN"
+    ]
+  },
+  {
+    "id": "lyrics",
+    "name": "LYRICS",
+    "count": 170,
+    "images": 0,
+    "groups": [
+      "Bộ tài liệu karaoke",
+      "Fanchant",
+      "Danh sách bài hát"
+    ]
+  },
+  {
+    "id": "board",
+    "name": "BOARD LỘN XỘN",
+    "count": 183,
+    "images": 622,
+    "groups": [
+      "Sự kiện & sold out",
+      "Poster, huy hiệu & credit",
+      "Top socialite",
+      "Ghi chú & trả job"
+    ]
+  },
+  {
+    "id": "luu-but",
+    "name": "LƯU BÚT CHÔNG GAI",
+    "count": 343,
+    "images": 0,
+    "groups": [
+      "Giới thiệu",
+      "Đại Nghĩa",
+      "Huỳnh Lập",
+      "Mew Amazing",
+      "Will",
+      "Hồ Đông Quan",
+      "Toki Thành Thỏ",
+      "K.O",
+      "Trịnh Thăng Bình",
+      "Thỏ (Da LAB)",
+      "Hà An Huy",
+      "Đinh Mạnh Ninh",
+      "Thơm (Da LAB)",
+      "Dũng DT",
+      "Thuận Nguyễn",
+      "Tùng Mint",
+      "Lê Xuân Tiền",
+      "Hoàng Rob",
+      "Đông Hùng",
+      "Phùng Minh Cương",
+      "Hoàng Tôn",
+      "Thái Lê Minh Hiếu",
+      "OSAD",
+      "Thái VG",
+      "Cheng",
+      "It's CHARLES.",
+      "Neko Lê",
+      "BB Trần",
+      "Jun Phạm",
+      "Thanh Duy",
+      "Duy Khánh",
+      "14 Casper",
+      "Nguyễn Văn Chung",
+      "Vương Anh Tú",
+      "Hoàng Dũng"
+    ]
+  },
+  {
+    "id": "memes",
+    "name": "MEMES",
+    "count": 22,
+    "images": 299,
+    "groups": [
+      "Memes"
+    ]
+  },
+  {
+    "id": "merch-card",
+    "name": "MERCH CARD",
+    "count": 166,
+    "images": 375,
+    "groups": [
+      "Merch card"
+    ]
+  }
+]

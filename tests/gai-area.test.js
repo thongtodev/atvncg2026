@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {filterArea,areaUrl,imageUrl} from '../src/models/gaiArea.js';
+const json=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
+const sections=json('../src/data/gaiAreaSections.json');
+const entries=sections.flatMap(s=>json('../public/gai-area/data/'+s.id+'.json'));
+test('Gai Area: 13 visible source sheets, hidden duplicate excluded',()=>{assert.equal(sections.length,13);assert.equal(entries.length,3492);assert.equal(new Set(entries.map(x=>x.id)).size,entries.length)});
+test('Gai Area: section totals and all structured entries',()=>{for(const s of sections){const rows=entries.filter(r=>r.section===s.id);assert.equal(rows.length,s.count);assert.equal(rows.reduce((n,r)=>n+r.images.length,0),s.images);for(const r of rows){assert.ok(r.group_name&&r.title);assert.ok(r.source_row>0);assert.ok(r.fields.length+r.images.length);for(const f of r.fields){assert.match(f.cell,/^[A-Z]+[1-9][0-9]*$/);assert.equal(typeof f.value,'string')}}}});
+test('Gai Area: all bundled image references exist',()=>{let n=0;for(const r of entries)for(const x of r.images){assert.ok(imageUrl(x.url));assert.ok(fs.existsSync(new URL('../public'+x.url,import.meta.url)));n++}assert.equal(n,1355)});
+test('Gai Area: source links safe',()=>{let n=0;for(const r of entries)for(const f of r.fields)if(f.url){assert.ok(areaUrl(f.url)||f.url.startsWith('#'));n++}assert.equal(n,2107);assert.equal(areaUrl('javascript:alert(1)'),null);assert.equal(imageUrl('data:text/html,x'),null)});
+test('Gai Area: accent insensitive search and group filter',()=>{const rs=[{title:'Đinh Mạnh Ninh',group_name:'Anh Tài',fields:[{value:'Hỏa Tâm'}]},{title:'Khác',group_name:'A',fields:[]}];assert.equal(filterArea(rs,{query:'dinh manh ninh hoa tam'}).length,1);assert.equal(filterArea(rs,{query:'hoa tam',group:'A'}).length,0);assert.ok(filterArea(entries.filter(x=>x.section==='tram-thong-tin'),{query:'Đại Nghĩa'}).length>0)});
+test('Gai Area: guestbook repeated artist header is respected',()=>{const row=entries.find(x=>x.section==='luu-but'&&x.source_row===43&&x.fields.some(f=>f.cell==='A43'));assert.equal(row.group_name,'Huỳnh Lập');assert.equal(row.fields[0].label,'Before')});
+test('Gai Area: original catalogue unchanged in shape',()=>{const d=json('../src/data/seed.json');assert.equal(Object.keys(d).length,12);assert.equal(d.artists.length,34);assert.equal(d.performances.length,63);assert.equal(d.inside_jokes.length,80)});

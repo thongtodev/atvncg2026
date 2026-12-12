@@ -1,0 +1,462 @@
+{
+  "artists": [
+    {
+      "key": "stage_name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "slug",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "real_name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "birth_date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "key": "birth_year",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "role",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "fandom_name",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "image",
+      "type": "text",
+      "required": false,
+      "upload": true
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "artist_social_links": [
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "platform",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "category",
+      "type": "text",
+      "required": false,
+      "default": "official",
+      "options": [
+        "official",
+        "personal",
+        "broadcast",
+        "fan"
+      ]
+    },
+    {
+      "key": "link_type",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "label",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "url",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 1
+    }
+  ],
+  "artist_achievements": [
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "description",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "year",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "source_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 1
+    }
+  ],
+  "artist_works": [
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "type",
+      "type": "text",
+      "required": false,
+      "default": "Tác phẩm"
+    },
+    {
+      "key": "note",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "source_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 1
+    }
+  ],
+  "performance_rounds": [
+    {
+      "key": "number",
+      "type": "number",
+      "required": true
+    },
+    {
+      "key": "slug",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "theme",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "status",
+      "type": "text",
+      "required": false,
+      "default": "completed",
+      "options": [
+        "completed",
+        "airing",
+        "upcoming"
+      ]
+    },
+    {
+      "key": "status_note",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "houses": [
+    {
+      "key": "performance_round_id",
+      "type": "number",
+      "required": true,
+      "ref": "performance_rounds"
+    },
+    {
+      "key": "leader_artist_id",
+      "type": "number",
+      "required": false,
+      "ref": "artists"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "slug",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "image",
+      "type": "text",
+      "required": false,
+      "upload": true
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "artist_house": [
+    {
+      "key": "house_id",
+      "type": "number",
+      "required": true,
+      "ref": "houses"
+    },
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "image",
+      "type": "text",
+      "required": false,
+      "upload": true
+    },
+    {
+      "key": "is_leader",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "performances": [
+    {
+      "key": "performance_round_id",
+      "type": "number",
+      "required": true,
+      "ref": "performance_rounds"
+    },
+    {
+      "key": "house_id",
+      "type": "number",
+      "required": false,
+      "ref": "houses"
+    },
+    {
+      "key": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "slug",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "type",
+      "type": "text",
+      "required": false,
+      "default": "Công diễn"
+    },
+    {
+      "key": "image",
+      "type": "text",
+      "required": false,
+      "upload": true
+    },
+    {
+      "key": "youtube_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "karaoke_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "facebook_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "group_score",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "lyrics",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "aired_at",
+      "type": "date",
+      "required": false
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "artist_performance": [
+    {
+      "key": "performance_id",
+      "type": "number",
+      "required": true,
+      "ref": "performances"
+    },
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "image",
+      "type": "text",
+      "required": false,
+      "upload": true
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "artist_round_scores": [
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "performance_round_id",
+      "type": "number",
+      "required": true,
+      "ref": "performance_rounds"
+    },
+    {
+      "key": "fire_score",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "rank",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "note",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "inside_jokes": [
+    {
+      "key": "joke",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "context",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "location",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "source_label",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "source_url",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "category",
+      "type": "text",
+      "required": false,
+      "default": "program",
+      "options": [
+        "program",
+        "community"
+      ]
+    },
+    {
+      "key": "sort_order",
+      "type": "number",
+      "required": false,
+      "default": 0
+    }
+  ],
+  "artist_inside_joke": [
+    {
+      "key": "artist_id",
+      "type": "number",
+      "required": true,
+      "ref": "artists"
+    },
+    {
+      "key": "inside_joke_id",
+      "type": "number",
+      "required": true,
+      "ref": "inside_jokes"
+    }
+  ]
+}

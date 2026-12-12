@@ -1,0 +1,29 @@
+import React,{useEffect,useState} from 'react';
+import sections from '../data/gaiAreaSections.json';
+import {loadArea,saveArea,deleteArea} from '../repositories/gaiAreaRepository.js';
+import {filterArea,areaUrl,imageUrl} from '../models/gaiArea.js';
+const pageSize=30;
+const empty=(section,rows)=>({id:crypto.randomUUID(),section,group_name:'',title:'',fields:[],images:[],source_row:null,sort_order:Math.max(0,...rows.map(x=>x.sort_order))+1,is_header:false});
+export default function GaiAreaAdmin(){
+ const [section,setSection]=useState(sections[0].id),[rows,setRows]=useState([]),[query,setQuery]=useState(''),[page,setPage]=useState(1),[draft,setDraft]=useState(null),[existing,setExisting]=useState(false),[busy,setBusy]=useState(false),[loading,setLoading]=useState(true),[error,setError]=useState(''),[reload,setReload]=useState(0);
+ useEffect(()=>{let active=true;setLoading(true);setError('');setRows([]);loadArea(section,{strict:true}).then(x=>{if(active)setRows(x.rows)}).catch(e=>{if(active)setError(e.message)}).finally(()=>{if(active)setLoading(false)});return()=>{active=false}},[section,reload]);
+ const filtered=filterArea(rows,{query}),last=Math.max(1,Math.ceil(filtered.length/pageSize)),current=Math.min(page,last);
+ const edit=(r,isExisting)=>{setExisting(isExisting);setDraft(JSON.parse(JSON.stringify(r)));setError('')};
+ const update=(k,v)=>setDraft(d=>({...d,[k]:v}));
+ const changeItem=(key,i,k,v)=>setDraft(d=>({...d,[key]:d[key].map((x,j)=>j===i?{...x,[k]:v}:x)}));
+ const addItem=key=>update(key,[...draft[key],key==='fields'?{cell:'',label:'',value:'',url:''}:{cell:'',url:''}]);
+ const removeItem=(key,i)=>update(key,draft[key].filter((_,j)=>j!==i));
+ async function submit(e){e.preventDefault();setBusy(true);setError('');try{
+  if(!draft.title.trim()||!draft.group_name.trim())throw Error('Cần tiêu đề và danh mục');
+  if(draft.fields.some(f=>f.url&&!areaUrl(f.url)&&!f.url.startsWith('#'))||draft.images.some(x=>!imageUrl(x.url)))throw Error('URL không hợp lệ');
+  await saveArea(draft,existing);setDraft(null);setReload(x=>x+1)
+ }catch(e){setError(e.message)}finally{setBusy(false)}}
+ async function remove(){if(!confirm('Xóa mục này khỏi Gai Con’s Area?'))return;setBusy(true);setError('');try{await deleteArea(draft.id);setDraft(null);setReload(x=>x+1)}catch(e){setError(e.message)}finally{setBusy(false)}}
+ return <><div className="admin-page-head"><div><span>QUẢN LÝ THƯ VIỆN</span><h1>GAI CON’S AREA</h1></div><button className="admin-btn admin-btn--primary" disabled={loading||busy||!!draft} onClick={()=>edit(empty(section,rows),false)}>+ THÊM MỤC</button></div>
+ <p>Quản trị dữ liệu Supabase; bản Excel đóng gói không bị ghi đè. Không thay đổi các bảng ATVNCG cũ.</p>{error&&<p role="alert" className="admin-alert admin-alert--error">{error}</p>}
+ {draft?<form className="admin-form admin-form-card" onSubmit={submit}><div className="admin-fields admin-fields--2"><label>Tiêu đề<input required value={draft.title} onChange={e=>update('title',e.target.value)}/></label><label>Danh mục<input required value={draft.group_name} onChange={e=>update('group_name',e.target.value)}/></label><label>Thứ tự<input type="number" step="1" required value={draft.sort_order} onChange={e=>update('sort_order',Number(e.target.value))}/></label></div>
+ <h2>Nội dung</h2>{draft.fields.map((f,i)=><div key={i} className="admin-fields admin-fields--2" style={{borderBottom:'1px solid #8884',padding:'10px 0'}}><label>Nhãn<input value={f.label} onChange={e=>changeItem('fields',i,'label',e.target.value)}/></label><label>Ô nguồn<input value={f.cell} onChange={e=>changeItem('fields',i,'cell',e.target.value)}/></label><label>Nội dung<textarea value={f.value} onChange={e=>changeItem('fields',i,'value',e.target.value)}/></label><label>Liên kết<input value={f.url||''} onChange={e=>changeItem('fields',i,'url',e.target.value)}/></label><button type="button" onClick={()=>removeItem('fields',i)}>Bỏ trường</button></div>)}<button type="button" className="admin-btn" onClick={()=>addItem('fields')}>+ Trường nội dung</button>
+ <h2>Ảnh</h2>{draft.images.map((x,i)=><div key={i} className="admin-fields admin-fields--2"><label>Ô nguồn<input value={x.cell} onChange={e=>changeItem('images',i,'cell',e.target.value)}/></label><label>URL ảnh<input required value={x.url} onChange={e=>changeItem('images',i,'url',e.target.value)}/></label><button type="button" onClick={()=>removeItem('images',i)}>Bỏ ảnh</button></div>)}<button type="button" className="admin-btn" onClick={()=>addItem('images')}>+ URL ảnh</button>
+ <div className="admin-form-actions"><button disabled={busy} className="admin-btn admin-btn--primary">LƯU</button><button type="button" disabled={busy} onClick={()=>setDraft(null)} className="admin-btn">HỦY</button>{existing&&<button type="button" disabled={busy} onClick={remove} className="admin-btn">XÓA</button>}</div></form>:<><div className="admin-toolbar"><select aria-label="Danh mục" value={section} onChange={e=>{setSection(e.target.value);setPage(1);setQuery('')}}>{sections.map(s=><option key={s.id} value={s.id}>{s.name}</option>)}</select><input placeholder="Tìm kiếm…" value={query} onChange={e=>{setQuery(e.target.value);setPage(1)}}/><span>{loading?'Đang tải…':filtered.length+' mục'}</span></div><div className="admin-table-wrap"><table className="admin-table"><thead><tr><th>Danh mục</th><th>Tiêu đề</th><th>Dòng nguồn</th><th>Thao tác</th></tr></thead><tbody>{filtered.slice((current-1)*pageSize,current*pageSize).map(r=><tr key={r.id}><td>{r.group_name}</td><td>{r.title}</td><td>{r.source_row||'Mới'}</td><td><button onClick={()=>edit(r,true)}>SỬA</button></td></tr>)}</tbody></table></div><div className="admin-toolbar"><button disabled={current===1} onClick={()=>setPage(current-1)}>Trước</button><span>{current}/{last}</span><button disabled={current===last} onClick={()=>setPage(current+1)}>Sau</button></div></>}
+ </>;
+}

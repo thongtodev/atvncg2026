@@ -1,0 +1,168 @@
+# CẤU TRÚC ẢNH CÔNG DIỄN – v15.5
+
+Quy ước: tất cả ảnh thay mới nên là **4:5**, ưu tiên `1080x1350` hoặc `1638x2048`.
+
+- `cover.webp` ngay dưới Nhóm/Nhà = ảnh đại diện Nhóm/Nhà.
+- `tiet-muc/<slug>/cover.webp` = ảnh tiết mục.
+- `members/<anh-tai>.webp` = ảnh Anh Tài theo đúng format tiết mục (chỉ Công 1 trở đi).
+- Công 0 không cần thư mục `members`: giao diện tự dùng ảnh công bố trong `public/images/anh-tai/`.
+
+## CÔNG 0
+
+- `cong-dien-0/anh-chang-nha-ben/cover.webp`
+- `cong-dien-0/anh-chang-nha-ben/tiet-muc/dang-yeu/cover.webp`
+- `cong-dien-0/anh-chang-nha-ben/tiet-muc/em-khong-quay-ve/cover.webp`
+- `cong-dien-0/anh-chang-nha-ben/tiet-muc/move-on/cover.webp`
+- `cong-dien-0/anh-chang-nha-ben/tiet-muc/roi-vao-tinh-yeu/cover.webp`
+- `cong-dien-0/anh-tai-hao-hoa/cover.webp`
+- `cong-dien-0/anh-tai-hao-hoa/tiet-muc/cause-i-love-you/cover.webp`
+- `cong-dien-0/anh-tai-hao-hoa/tiet-muc/duong-cong/cover.webp`
+- `cong-dien-0/anh-tai-hao-hoa/tiet-muc/keep-me-in-love/cover.webp`
+- `cong-dien-0/anh-tai-hao-hoa/tiet-muc/tinh-nhan-oi/cover.webp`
+- `cong-dien-0/anh-tai-lam-chieu/cover.webp`
+- `cong-dien-0/anh-tai-lam-chieu/tiet-muc/kim/cover.webp`
+- `cong-dien-0/anh-tai-lam-chieu/tiet-muc/lam-duoc-nha/cover.webp`
+- `cong-dien-0/anh-tai-lam-chieu/tiet-muc/mat-nai-cha-cha-cha/cover.webp`
+- `cong-dien-0/anh-tai-lam-chieu/tiet-muc/u-thi/cover.webp`
+- `cong-dien-0/anh-tai-noi-luc/cover.webp`
+- `cong-dien-0/anh-tai-noi-luc/tiet-muc/cho-nguoi-noi-ay/cover.webp`
+- `cong-dien-0/anh-tai-noi-luc/tiet-muc/hoa-dao/cover.webp`
+- `cong-dien-0/anh-tai-noi-luc/tiet-muc/nhung-ban-chan-lang-le/cover.webp`
+- `cong-dien-0/anh-tai-noi-luc/tiet-muc/thang-tu-la-loi-noi-doi-cua-em/cover.webp`
+- `cong-dien-0/anh-tai-tinh/cover.webp`
+- `cong-dien-0/anh-tai-tinh/tiet-muc/anh-say-roi/cover.webp`
+- `cong-dien-0/anh-tai-tinh/tiet-muc/mot-doi-nguoi-tot-nhat-cho-em/cover.webp`
+- `cong-dien-0/anh-tai-tinh/tiet-muc/nang-tho/cover.webp`
+- `cong-dien-0/anh-tai-tinh/tiet-muc/neu-co-the-gioi-song-song/cover.webp`
+- `cong-dien-0/anh-tai-tinh/tiet-muc/nua-thap-ky-ba-muoi-cai-chop-mat/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/1-phan-tram/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/do-u-see/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/khong-loi-thoat/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/khong-vua-y/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/tinh-tu-cau/cover.webp`
+- `cong-dien-0/biet-doi-tai-xuat/tiet-muc/xin-hay-thu-tha/cover.webp`
+- `cong-dien-0/nhung-ke-lang-du/cover.webp`
+- `cong-dien-0/nhung-ke-lang-du/tiet-muc/cho-anh-xin-so-nha/cover.webp`
+- `cong-dien-0/nhung-ke-lang-du/tiet-muc/em-toi-doi-muoi/cover.webp`
+- `cong-dien-0/nhung-ke-lang-du/tiet-muc/vao-ha/cover.webp`
+- `cong-dien-0/nhung-ke-lang-du/tiet-muc/xe-dap/cover.webp`
+- `cong-dien-0/quai-kiet-mong-mo/cover.webp`
+- `cong-dien-0/quai-kiet-mong-mo/tiet-muc/ban-tinh-ca-khong-ten/cover.webp`
+- `cong-dien-0/quai-kiet-mong-mo/tiet-muc/nguoi-ay/cover.webp`
+- `cong-dien-0/quai-kiet-mong-mo/tiet-muc/nhuc-tiem-thuc/cover.webp`
+- `cong-dien-0/quai-kiet-mong-mo/tiet-muc/vo-tan/cover.webp`
+- `cong-dien-0/tiet-muc-rieng/hoa-tam/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/tiet-muc/cham-lan-moi-em/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/tiet-muc/dieu-gi-noi-ta-cho-em/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/tiet-muc/hay-khoc-tren-vai-anh/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/tiet-muc/rac-roi/cover.webp`
+- `cong-dien-0/tinh-dau-ruc-chay/tiet-muc/xin-hay-roi-xa/cover.webp`
+- `cong-dien-0/to-doi-song-ngam/cover.webp`
+- `cong-dien-0/to-doi-song-ngam/tiet-muc/dat-vao-tim-em/cover.webp`
+- `cong-dien-0/to-doi-song-ngam/tiet-muc/dear/cover.webp`
+- `cong-dien-0/to-doi-song-ngam/tiet-muc/my-calm/cover.webp`
+- `cong-dien-0/to-doi-song-ngam/tiet-muc/zung-zang-zung-ze/cover.webp`
+
+## CÔNG 1
+
+- `cong-dien-1/nha-cui-lua/cover.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/cover.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/members/dai-nghia.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/members/dinh-manh-ninh.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/members/its-charles.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/members/trinh-thang-binh.webp`
+- `cong-dien-1/nha-cui-lua/tiet-muc/qua-khu-con-lai-gi/members/will.webp`
+- `cong-dien-1/nha-dien-anh/cover.webp`
+- `cong-dien-1/nha-dien-anh/tiet-muc/anh-se-den-cung-con-mua/cover.webp`
+- `cong-dien-1/nha-dien-anh/tiet-muc/anh-se-den-cung-con-mua/members/neko-le.webp`
+- `cong-dien-1/nha-dien-anh/tiet-muc/anh-se-den-cung-con-mua/members/nguyen-van-chung.webp`
+- `cong-dien-1/nha-dien-anh/tiet-muc/anh-se-den-cung-con-mua/members/phung-minh-cuong.webp`
+- `cong-dien-1/nha-dien-anh/tiet-muc/anh-se-den-cung-con-mua/members/tung-mint.webp`
+- `cong-dien-1/nha-hoa-lua/cover.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/cover.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/members/cheng.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/members/hoang-dung.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/members/hoang-rob.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/members/thom-da-lab.webp`
+- `cong-dien-1/nha-hoa-lua/tiet-muc/let-me-go/members/vuong-anh-tu.webp`
+- `cong-dien-1/nha-lam-manh/cover.webp`
+- `cong-dien-1/nha-lam-manh/tiet-muc/nhong-nhong-nhong/cover.webp`
+- `cong-dien-1/nha-lam-manh/tiet-muc/nhong-nhong-nhong/members/huynh-lap.webp`
+- `cong-dien-1/nha-lam-manh/tiet-muc/nhong-nhong-nhong/members/thai-le-minh-hieu.webp`
+- `cong-dien-1/nha-lam-manh/tiet-muc/nhong-nhong-nhong/members/thai-vg.webp`
+- `cong-dien-1/nha-my-nam/cover.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/cover.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/members/bb-tran.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/members/duy-khanh.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/members/le-xuan-tien.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/members/thuan-nguyen.webp`
+- `cong-dien-1/nha-my-nam/tiet-muc/buong-tay/members/toki-thanh-tho.webp`
+- `cong-dien-1/nha-ngoai-o/cover.webp`
+- `cong-dien-1/nha-ngoai-o/tiet-muc/xa/cover.webp`
+- `cong-dien-1/nha-ngoai-o/tiet-muc/xa/members/14-casper.webp`
+- `cong-dien-1/nha-ngoai-o/tiet-muc/xa/members/dong-hung.webp`
+- `cong-dien-1/nha-ngoai-o/tiet-muc/xa/members/ko.webp`
+- `cong-dien-1/nha-soan-nhac/cover.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/cover.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/members/ha-an-huy.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/members/ho-dong-quan.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/members/hoang-ton.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/members/osad.webp`
+- `cong-dien-1/nha-soan-nhac/tiet-muc/no-em-ca-bau-troi/members/tho-da-lab.webp`
+- `cong-dien-1/nha-vinh-quy-bai-to/cover.webp`
+- `cong-dien-1/nha-vinh-quy-bai-to/tiet-muc/ly-ngua-o-hue/cover.webp`
+- `cong-dien-1/nha-vinh-quy-bai-to/tiet-muc/ly-ngua-o-hue/members/jun-pham.webp`
+- `cong-dien-1/nha-vinh-quy-bai-to/tiet-muc/ly-ngua-o-hue/members/mew-amazing.webp`
+- `cong-dien-1/nha-vinh-quy-bai-to/tiet-muc/ly-ngua-o-hue/members/thanh-duy.webp`
+
+## CÔNG 2
+
+- `cong-dien-2/nha-chien-ma/cover.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/chim-sao-ngay-xua/cover.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/chim-sao-ngay-xua/members/bb-tran.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/chim-sao-ngay-xua/members/dai-nghia.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/chim-sao-ngay-xua/members/nguyen-van-chung.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/chim-sao-ngay-xua/members/thanh-duy.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/em-chi-im-lang/cover.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/em-chi-im-lang/members/ha-an-huy.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/em-chi-im-lang/members/phung-minh-cuong.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/em-chi-im-lang/members/thuan-nguyen.webp`
+- `cong-dien-2/nha-chien-ma/tiet-muc/em-chi-im-lang/members/trinh-thang-binh.webp`
+- `cong-dien-2/nha-hien-nhien/cover.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/tan-bien/cover.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/tan-bien/members/dinh-manh-ninh.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/tan-bien/members/duy-khanh.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/tan-bien/members/toki-thanh-tho.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/tan-bien/members/will.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/truoc-khi-em-ton-tai/cover.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/truoc-khi-em-ton-tai/members/cheng.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/truoc-khi-em-ton-tai/members/huynh-lap.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/truoc-khi-em-ton-tai/members/neko-le.webp`
+- `cong-dien-2/nha-hien-nhien/tiet-muc/truoc-khi-em-ton-tai/members/thai-le-minh-hieu.webp`
+- `cong-dien-2/nha-long-ma/cover.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/anh-sang-cua-doi-toi/cover.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/anh-sang-cua-doi-toi/members/hoang-dung.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/anh-sang-cua-doi-toi/members/hoang-rob.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/anh-sang-cua-doi-toi/members/jun-pham.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/anh-sang-cua-doi-toi/members/thai-vg.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/moi-buon-sang-choi/cover.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/moi-buon-sang-choi/members/dong-hung.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/moi-buon-sang-choi/members/its-charles.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/moi-buon-sang-choi/members/mew-amazing.webp`
+- `cong-dien-2/nha-long-ma/tiet-muc/moi-buon-sang-choi/members/tung-mint.webp`
+- `cong-dien-2/nha-tham-hiem/cover.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/nguoi-ve-noi-dau/cover.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/nguoi-ve-noi-dau/members/hoang-ton.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/nguoi-ve-noi-dau/members/le-xuan-tien.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/nguoi-ve-noi-dau/members/tho-da-lab.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/nguoi-ve-noi-dau/members/thom-da-lab.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/sao-phai-xoan/cover.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/sao-phai-xoan/members/ho-dong-quan.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/sao-phai-xoan/members/ko.webp`
+- `cong-dien-2/nha-tham-hiem/tiet-muc/sao-phai-xoan/members/osad.webp`
+- `cong-dien-2/tiet-muc-rieng/gia-tu-di-vang/cover.webp`
+- `cong-dien-2/tiet-muc-rieng/gia-tu-di-vang/members/dinh-manh-ninh.webp`
+- `cong-dien-2/tiet-muc-rieng/giot-nang-ben-them/cover.webp`
+- `cong-dien-2/tiet-muc-rieng/giot-nang-ben-them/members/ha-an-huy.webp`

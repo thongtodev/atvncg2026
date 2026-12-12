@@ -1,0 +1,272 @@
+/* Artist journey - emphasized layout v15.11 */
+.artist-journey {
+    margin-top: 64px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line, rgba(255,255,255,.10));
+}
+.artist-journey__head { margin-bottom: 30px; }
+.artist-journey__rounds {
+    display: grid;
+    gap: 26px;
+}
+.artist-journey-round {
+    min-width: 0;
+    padding: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.10);
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 100% 0, rgba(240,182,75,.12), transparent 28%),
+        linear-gradient(180deg, rgba(255,255,255,.030), rgba(255,255,255,.014));
+    box-shadow: 0 18px 38px rgba(0,0,0,.22);
+}
+.artist-journey-round__header {
+    display: block;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.artist-journey-round__title { min-width: 0; }
+.artist-journey-round__title > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: var(--gold, #f0b64b);
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .24em;
+}
+.artist-journey-round__title h3 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2.3rem, 4.2vw, 3.5rem);
+    line-height: 1.02;
+    letter-spacing: -.04em;
+}
+.artist-journey-round__theme {
+    position: relative;
+    margin-top: 18px;
+    padding: 20px 22px 18px;
+    border: 1px solid rgba(240,182,75,.24);
+    border-radius: 20px;
+    background:
+        linear-gradient(135deg, rgba(240,182,75,.14), rgba(240,182,75,.05)),
+        rgba(255,255,255,.02);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.04);
+}
+.artist-journey-round__theme::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    border-radius: 20px 0 0 20px;
+    background: linear-gradient(180deg, #f0b64b, #e86021);
+}
+.artist-journey-round__theme small {
+    display: block;
+    margin-bottom: 8px;
+    padding-left: 10px;
+    color: var(--gold, #f0b64b);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .22em;
+}
+.artist-journey-round__theme strong {
+    display: block;
+    padding-left: 10px;
+    color: #fff7ea;
+    font-size: clamp(1.15rem, 2vw, 1.48rem);
+    line-height: 1.5;
+    font-weight: 700;
+}
+.artist-journey-houses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 16px;
+    padding-top: 22px;
+}
+.artist-journey-house {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 88px minmax(0,1fr) auto;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 20px;
+    background: rgba(255,255,255,.03);
+    color: var(--text, #fff);
+    text-decoration: none;
+    transition: border-color .2s ease, background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.artist-journey-house:hover {
+    transform: translateY(-3px);
+    border-color: rgba(240,182,75,.56);
+    background: rgba(240,182,75,.065);
+    box-shadow: 0 16px 32px rgba(0,0,0,.16);
+}
+.artist-journey-house img {
+    width: 88px !important;
+    height: 110px !important;
+    max-width: 88px !important;
+    max-height: 110px !important;
+    display: block;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #111;
+}
+.artist-journey-house small,
+.artist-journey-performance__text small {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--gold, #f0b64b);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .17em;
+}
+.artist-journey-house strong {
+    display: block;
+    min-width: 0;
+    font-size: 1.36rem;
+    line-height: 1.22;
+}
+.artist-journey-house em {
+    color: rgba(255,255,255,.48);
+    font-style: normal;
+    font-size: 1.2rem;
+}
+.artist-journey-performances {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 16px;
+    padding-top: 22px;
+}
+.artist-journey-performance {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 108px minmax(0,1fr) auto;
+    align-items: center;
+    gap: 18px;
+    padding: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.10);
+    border-radius: 20px;
+    background: rgba(0,0,0,.14);
+    color: var(--text, #fff);
+    text-decoration: none;
+    transition: border-color .2s ease, background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.artist-journey-performance:hover {
+    transform: translateY(-3px);
+    border-color: rgba(240,182,75,.48);
+    background: rgba(255,255,255,.04);
+    box-shadow: 0 16px 32px rgba(0,0,0,.16);
+}
+.artist-journey-performance__image {
+    width: 108px !important;
+    height: 136px !important;
+    max-width: 108px !important;
+    max-height: 136px !important;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #111;
+    color: rgba(255,255,255,.45);
+    font-size: .55rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+}
+.artist-journey-performance__image img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    display: block;
+    object-fit: cover;
+}
+.artist-journey-performance__text { min-width: 0; }
+.artist-journey-performance__text strong {
+    display: block;
+    overflow: hidden;
+    color: var(--text, #fff);
+    font-size: 1.62rem;
+    line-height: 1.16;
+    text-overflow: ellipsis;
+}
+.artist-journey-performance__text em {
+    display: block;
+    margin-top: 8px;
+    color: rgba(255,255,255,.48);
+    font-size: .96rem;
+    font-style: normal;
+}
+.artist-journey-performance__arrow {
+    padding-right: 4px;
+    color: rgba(255,255,255,.42);
+    font-size: 1.6rem;
+    transition: transform .2s ease, color .2s ease;
+}
+.artist-journey-performance:hover .artist-journey-performance__arrow {
+    transform: translateX(4px);
+    color: var(--gold, #f0b64b);
+}
+@media (max-width: 900px) {
+    .artist-journey-performances {
+        grid-template-columns: 1fr;
+    }
+    .artist-journey-houses {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 640px) {
+    .artist-journey {
+        margin-top: 42px;
+        padding-top: 28px;
+    }
+    .artist-journey-round {
+        padding: 18px;
+        border-radius: 18px;
+    }
+    .artist-journey-round__title h3 {
+        font-size: 2.15rem;
+    }
+    .artist-journey-round__theme {
+        padding: 16px 16px 15px;
+        margin-top: 14px;
+        border-radius: 16px;
+    }
+    .artist-journey-round__theme strong {
+        font-size: 1rem;
+        line-height: 1.45;
+    }
+    .artist-journey-house {
+        grid-template-columns: 72px minmax(0,1fr) auto;
+        padding: 13px;
+    }
+    .artist-journey-house img {
+        width: 72px !important;
+        height: 90px !important;
+        max-width: 72px !important;
+        max-height: 90px !important;
+    }
+    .artist-journey-house strong {
+        font-size: 1.08rem;
+    }
+    .artist-journey-performance {
+        grid-template-columns: 84px minmax(0,1fr) auto;
+        padding: 13px;
+    }
+    .artist-journey-performance__image {
+        width: 84px !important;
+        height: 106px !important;
+        max-width: 84px !important;
+        max-height: 106px !important;
+    }
+    .artist-journey-performance__text strong {
+        font-size: 1.18rem;
+    }
+}

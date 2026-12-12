@@ -1,0 +1,61 @@
+Ảnh Công diễn 1 — tên file chuẩn (WebP, giữ đúng tên).
+Đường dẫn lưu trong dữ liệu: images/congdien/congdien1/<thư mục>/<tên file>
+
+nha/  (8 file)
+  [x] nha-my-nam.webp   — Nhà Mỹ Nam
+  [x] nha-ngoai-o.webp   — Nhà Ngoại Ô
+  [x] nha-cui-lua.webp   — Nhà Củi Lửa
+  [x] nha-lam-manh.webp   — Nhà Làm Mạnh
+  [x] nha-vinh-quy-bai-to.webp   — Nhà Vinh Quy Bái Tổ
+  [x] nha-dien-anh.webp   — Nhà Điện Ảnh
+  [x] nha-soan-nhac.webp   — Nhà Soạn Nhạc
+  [x] nha-hoa-lua.webp   — Nhà Hoa Lửa
+
+tietmuc/  (8 file)
+  [x] buong-tay.webp   — Buông Tay
+  [x] xa.webp   — Xa
+  [x] qua-khu-con-lai-gi.webp   — Quá Khứ Còn Lại Gì
+  [x] nhong-nhong-nhong.webp   — Nhong Nhong Nhong
+  [x] ly-ngua-o-hue.webp   — Lý Ngựa Ô Huế
+  [x] anh-se-den-cung-con-mua.webp   — Anh Sẽ Đến Cùng Cơn Mưa
+  [x] no-em-ca-bau-troi.webp   — Nợ Em Cả Bầu Trời
+  [x] let-me-go.webp   — Let Me Go
+
+thanhvien/  (33 file)
+  [x] buong-tay-bb-tran.webp   — BB Trần · Buông Tay
+  [x] buong-tay-thuan-nguyen.webp   — Thuận Nguyễn · Buông Tay
+  [x] buong-tay-toki-thanh-tho.webp   — Toki Thành Thỏ · Buông Tay
+  [x] buong-tay-duy-khanh.webp   — Duy Khánh · Buông Tay
+  [x] buong-tay-le-xuan-tien.webp   — Lê Xuân Tiền · Buông Tay
+  [x] xa-dong-hung.webp   — Đông Hùng · Xa
+  [x] xa-ko.webp   — K.O · Xa
+  [x] xa-14-casper.webp   — 14 Casper · Xa
+  [x] qua-khu-con-lai-gi-will.webp   — Will · Quá Khứ Còn Lại Gì
+  [x] qua-khu-con-lai-gi-dai-nghia.webp   — Đại Nghĩa · Quá Khứ Còn Lại Gì
+  [x] qua-khu-con-lai-gi-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Quá Khứ Còn Lại Gì
+  [x] qua-khu-con-lai-gi-trinh-thang-binh.webp   — Trịnh Thăng Bình · Quá Khứ Còn Lại Gì
+  [x] qua-khu-con-lai-gi-its-charles.webp   — It's CHARLES. · Quá Khứ Còn Lại Gì
+  [x] nhong-nhong-nhong-huynh-lap.webp   — Huỳnh Lập · Nhong Nhong Nhong
+  [x] nhong-nhong-nhong-thai-vg.webp   — Thái VG · Nhong Nhong Nhong
+  [x] nhong-nhong-nhong-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Nhong Nhong Nhong
+  [x] ly-ngua-o-hue-thanh-duy.webp   — Thanh Duy · Lý Ngựa Ô Huế
+  [x] ly-ngua-o-hue-jun-pham.webp   — Jun Phạm · Lý Ngựa Ô Huế
+  [x] ly-ngua-o-hue-mew-amazing.webp   — Mew Amazing · Lý Ngựa Ô Huế
+  [x] anh-se-den-cung-con-mua-nguyen-van-chung.webp   — Nguyễn Văn Chung · Anh Sẽ Đến Cùng Cơn Mưa
+  [x] anh-se-den-cung-con-mua-tung-mint.webp   — Tùng Mint · Anh Sẽ Đến Cùng Cơn Mưa
+  [x] anh-se-den-cung-con-mua-neko-le.webp   — Neko Lê · Anh Sẽ Đến Cùng Cơn Mưa
+  [x] anh-se-den-cung-con-mua-phung-minh-cuong.webp   — Phùng Minh Cương · Anh Sẽ Đến Cùng Cơn Mưa
+  [x] no-em-ca-bau-troi-tho-da-lab.webp   — Thỏ (Da LAB) · Nợ Em Cả Bầu Trời
+  [x] no-em-ca-bau-troi-hoang-ton.webp   — Hoàng Tôn · Nợ Em Cả Bầu Trời
+  [x] no-em-ca-bau-troi-osad.webp   — OSAD · Nợ Em Cả Bầu Trời
+  [x] no-em-ca-bau-troi-ho-dong-quan.webp   — Hồ Đông Quan · Nợ Em Cả Bầu Trời
+  [x] no-em-ca-bau-troi-ha-an-huy.webp   — Hà An Huy · Nợ Em Cả Bầu Trời
+  [x] let-me-go-thom-da-lab.webp   — Thơm (Da LAB) · Let Me Go
+  [x] let-me-go-vuong-anh-tu.webp   — Vương Anh Tú · Let Me Go
+  [x] let-me-go-hoang-rob.webp   — Hoàng Rob · Let Me Go
+  [x] let-me-go-hoang-dung.webp   — Hoàng Dũng · Let Me Go
+  [x] let-me-go-cheng.webp   — Cheng · Let Me Go
+
+[x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
+Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.
+Thành viên nhà dùng chung ảnh nhà (nha/), giống Công 1–2.

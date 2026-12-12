@@ -1,0 +1,64 @@
+Ảnh Công diễn 3 — tên file chuẩn (WebP, giữ đúng tên).
+Đường dẫn lưu trong dữ liệu: images/congdien/congdien3/<thư mục>/<tên file>
+
+nha/  (8 file)
+  [~] nha-nguyen-to.webp   — Nhà Nguyên Tố
+  [~] nha-quy-tu.webp   — Nhà Quý Tử
+  [~] nha-benh-bong.webp   — Nhà Bềnh Bồng
+  [~] nha-hop-luc.webp   — Nhà Hợp Lực
+  [~] nha-ruc-ro.webp   — Nhà Rực Rỡ
+  [~] nha-my-man.webp   — Nhà Mỹ Mãn
+  [~] lien-minh-1-nha-nguyen-to-nha-benh-bong-nha-ruc-ro.webp   — Liên Minh 1 (Nhà Nguyên Tố + Nhà Bềnh Bồng + Nhà Rực Rỡ)
+  [~] lien-minh-2-nha-quy-tu-nha-my-man-nha-hop-luc.webp   — Liên Minh 2 (Nhà Quý Tử + Nhà Mỹ Mãn + Nhà Hợp Lực)
+
+tietmuc/  (8 file)
+  [x] we-win-this-game.webp   — We Win This Game
+  [x] mot-dem-duy-nhat.webp   — Một Đêm Duy Nhất
+  [x] nho-xiu-nho-xiu.webp   — Nhỏ Xíu Nhỏ Xiu
+  [x] nhung-nam-thang-ay.webp   — Những Năm Tháng Ấy
+  [x] chien.webp   — Chiến
+  [x] khap-chon-thien-ha.webp   — Khắp Chốn Thiên Hà
+  [x] buon-thi-cu-khoc-di.webp   — Buồn Thì Cứ Khóc Đi
+  [x] xuan-thi.webp   — Xuân Thì
+
+thanhvien/  (36 file)
+  [x] we-win-this-game-cheng.webp   — Cheng · We Win This Game
+  [x] we-win-this-game-ko.webp   — K.O · We Win This Game
+  [x] we-win-this-game-toki-thanh-tho.webp   — Toki Thành Thỏ · We Win This Game
+  [x] we-win-this-game-duy-khanh.webp   — Duy Khánh · We Win This Game
+  [x] we-win-this-game-phung-minh-cuong.webp   — Phùng Minh Cương · We Win This Game
+  [x] mot-dem-duy-nhat-mew-amazing.webp   — Mew Amazing · Một Đêm Duy Nhất
+  [x] mot-dem-duy-nhat-hoang-ton.webp   — Hoàng Tôn · Một Đêm Duy Nhất
+  [x] mot-dem-duy-nhat-bb-tran.webp   — BB Trần · Một Đêm Duy Nhất
+  [x] mot-dem-duy-nhat-thai-le-minh-hieu.webp   — Thái Lê Minh Hiếu · Một Đêm Duy Nhất
+  [x] mot-dem-duy-nhat-neko-le.webp   — Neko Lê · Một Đêm Duy Nhất
+  [x] nho-xiu-nho-xiu-huynh-lap.webp   — Huỳnh Lập · Nhỏ Xíu Nhỏ Xiu
+  [x] nho-xiu-nho-xiu-its-charles.webp   — It's CHARLES. · Nhỏ Xíu Nhỏ Xiu
+  [x] nho-xiu-nho-xiu-jun-pham.webp   — Jun Phạm · Nhỏ Xíu Nhỏ Xiu
+  [x] nho-xiu-nho-xiu-ho-dong-quan.webp   — Hồ Đông Quan · Nhỏ Xíu Nhỏ Xiu
+  [x] nho-xiu-nho-xiu-thom-da-lab.webp   — Thơm (Da LAB) · Nhỏ Xíu Nhỏ Xiu
+  [x] nhung-nam-thang-ay-thai-vg.webp   — Thái VG · Những Năm Tháng Ấy
+  [x] nhung-nam-thang-ay-dinh-manh-ninh.webp   — Đinh Mạnh Ninh · Những Năm Tháng Ấy
+  [x] nhung-nam-thang-ay-trinh-thang-binh.webp   — Trịnh Thăng Bình · Những Năm Tháng Ấy
+  [x] nhung-nam-thang-ay-nguyen-van-chung.webp   — Nguyễn Văn Chung · Những Năm Tháng Ấy
+  [x] nhung-nam-thang-ay-tung-mint.webp   — Tùng Mint · Những Năm Tháng Ấy
+  [x] chien-hoang-dung.webp   — Hoàng Dũng · Chiến
+  [x] chien-hoang-rob.webp   — Hoàng Rob · Chiến
+  [x] chien-thanh-duy.webp   — Thanh Duy · Chiến
+  [x] chien-will.webp   — Will · Chiến
+  [x] chien-tho-da-lab.webp   — Thỏ (Da LAB) · Chiến
+  [x] khap-chon-thien-ha-ha-an-huy.webp   — Hà An Huy · Khắp Chốn Thiên Hà
+  [x] khap-chon-thien-ha-osad.webp   — OSAD · Khắp Chốn Thiên Hà
+  [x] khap-chon-thien-ha-thuan-nguyen.webp   — Thuận Nguyễn · Khắp Chốn Thiên Hà
+  [x] khap-chon-thien-ha-dai-nghia.webp   — Đại Nghĩa · Khắp Chốn Thiên Hà
+  [x] khap-chon-thien-ha-dong-hung.webp   — Đông Hùng · Khắp Chốn Thiên Hà
+  [x] buon-thi-cu-khoc-di-its-charles.webp   — It's CHARLES. · Buồn Thì Cứ Khóc Đi
+  [x] buon-thi-cu-khoc-di-will.webp   — Will · Buồn Thì Cứ Khóc Đi
+  [x] buon-thi-cu-khoc-di-ko.webp   — K.O · Buồn Thì Cứ Khóc Đi
+  [x] xuan-thi-dong-hung.webp   — Đông Hùng · Xuân Thì
+  [x] xuan-thi-hoang-ton.webp   — Hoàng Tôn · Xuân Thì
+  [x] xuan-thi-tung-mint.webp   — Tùng Mint · Xuân Thì
+
+[x] ảnh thật · [~] ảnh tạm, ghi đè bằng ảnh thật cùng tên · [ ] chưa có file
+Đường dẫn đã gán sẵn vào dữ liệu: ghi đè ảnh tạm bằng ảnh thật cùng tên rồi deploy là ảnh tự lên.
+Thành viên nhà dùng chung ảnh nhà (nha/), giống Công 1–2.
