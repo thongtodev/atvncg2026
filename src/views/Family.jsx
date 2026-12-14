@@ -89,7 +89,7 @@ function Members({d,page}){
 function Trophies({page}){
  return <>
   <Heading page={page}/>
-  <ul className={"sheet-trophies sheet-trophies--"+page.items.length}>{page.items.map(a=><li key={a.id}><Link to={artistPath(a)}>
+  <ul className="sheet-trophies" style={{"--rows":Math.ceil(page.items.length/2)}}>{page.items.map(a=><li key={a.id}><Link to={artistPath(a)}>
    <Mount><Photo fit thumb src={trophyImage(a)||a.image} fallback={a.image} alt=""/></Mount>
    <span>{a.stage_name}</span>
   </Link></li>)}</ul>

@@ -487,16 +487,16 @@ body.family-book{overflow:hidden;background:#1a2524}
 .theme-yb .sheet-ledger__titles{display:block;margin-top:3px;font:400 1.05rem/1.3 var(--hand);color:var(--accent-text)}
 .theme-yb .sheet-ledger a:hover strong{color:var(--accent-text)}
 
-.theme-yb .sheet-trophies{display:grid;flex:1;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:18px 16px;min-height:0;margin-top:16px;list-style:none}
-.theme-yb .sheet-trophies li{min-height:0}
-/* Five on the last page: 3 above, 2 centred below */
-.theme-yb .sheet-trophies--5{grid-template-columns:repeat(6,minmax(0,1fr))}
-.theme-yb .sheet-trophies--5 li{grid-column:span 2}
-.theme-yb .sheet-trophies--5 li:nth-child(4){grid-column:2/span 2}
-.theme-yb .sheet-trophies a{display:flex;flex-direction:column;height:100%;color:var(--fg);text-align:center;text-decoration:none}
-.theme-yb .sheet-trophies .mount{--c:14px;flex:1;min-height:0;padding:4px}
+.theme-yb .sheet-trophies{--gy:22px;--cap:2.2rem;display:grid;flex:1;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;gap:var(--gy) 16px;container-type:size;min-height:0;margin-top:16px;list-style:none}
+.theme-yb .sheet-trophies li{display:flex;justify-content:flex-start;min-height:0}
+.theme-yb .sheet-trophies li:nth-child(odd){justify-content:flex-end}
+/* An odd last photo sits alone, centred under the pair above (5 → 2 + 2 + 1) */
+.theme-yb .sheet-trophies li:nth-child(odd):last-child{grid-column:1/-1;justify-content:center}
+.theme-yb .sheet-trophies a{display:flex;flex-direction:column;align-items:center;width:min(calc((100cqw - 16px) / 2),calc((100cqh - (var(--rows) - 1) * var(--gy)) / var(--rows) - var(--cap)));color:var(--fg);text-align:center;text-decoration:none}
+/* Trophy photos are square: the mount keeps that shape and the whole picture shows, never cropped */
+.theme-yb .sheet-trophies .mount{--c:14px;flex:none;width:100%;aspect-ratio:1/1;padding:4px}
 .theme-yb .sheet-trophies .photo-fit__bg{display:none}
-.theme-yb .sheet-trophies .photo-fit__img{object-fit:cover;object-position:50% 25%}
+.theme-yb .sheet-trophies .photo-fit__img{object-fit:contain}
 .theme-yb .sheet-trophies span:last-child{display:block;flex:none;margin-top:7px;font:400 1.05rem/1.15 var(--hand);color:var(--fg-dim);transition:color .15s}
 .theme-yb .sheet-trophies a:hover span:last-child{color:var(--accent-text)}
 
@@ -520,7 +520,7 @@ body.family-book{overflow:hidden;background:#1a2524}
 .theme-yb .book.is-narrow .sheet-ledger a{gap:12px;padding:6px 0}
 .theme-yb .book.is-narrow .sheet-ledger strong{font-size:1.15rem}
 .theme-yb .book.is-narrow .sheet-ledger__titles{font-size:.95rem}
-.theme-yb .book.is-narrow .sheet-trophies{gap:10px;margin-top:10px;padding-bottom:4px}
+.theme-yb .book.is-narrow .sheet-trophies{--gy:10px;margin-top:10px;padding-bottom:4px}
 .theme-yb .book.is-narrow .sheet-trophies span:last-child{font-size:.95rem}
 .theme-yb .book.is-narrow .sheet-awards{gap:16px 12px;margin-top:12px}
 .theme-yb .book.is-narrow .sheet-awards h3{margin-top:8px;font-size:.98rem}
