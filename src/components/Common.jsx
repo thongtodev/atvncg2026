@@ -1,6 +1,9 @@
-import React,{useEffect,useRef,useState} from 'react';
+import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {Link} from 'react-router-dom';
 import {asset,thumbAsset,safeUrl,artistPath,videoUrl,formatDate,formatNumber} from '../models/catalog.js';
+
+/** Body class between public pages and while loading (matches index.html). */
+export const PUBLIC_BODY='theme-yb antialiased';
 
 const nav=[
  ['artists','/','Anh Tài'],
@@ -20,10 +23,11 @@ function Brand(){
 
 /** Site frame (masthead, footer, scroll progress). `bare` drops the frame for full-screen pages such as the Gia tộc book. */
 export function Layout({active,bodyClass,title,back,backLabel='Niên khóa 26',bare=false,children}){
- useEffect(()=>{
+ // Layout effect: the page class must be on <body> before the first paint, or the base (dark) theme flashes.
+ useLayoutEffect(()=>{
   document.body.className=bodyClass+' antialiased';
   document.title=title+' – ATVNCG 2026';
-  if(bare)return ()=>{document.body.className=''};
+  if(bare)return ()=>{document.body.className=PUBLIC_BODY};
   const progress=document.createElement('div');
   progress.className='scroll-progress';
   progress.setAttribute('aria-hidden','true');
@@ -32,7 +36,7 @@ export function Layout({active,bodyClass,title,back,backLabel='Niên khóa 26',b
   window.addEventListener('scroll',scroll,{passive:true});
   window.addEventListener('resize',scroll);
   scroll();
-  return()=>{document.body.className='';progress.remove();window.removeEventListener('scroll',scroll);window.removeEventListener('resize',scroll)};
+  return()=>{document.body.className=PUBLIC_BODY;progress.remove();window.removeEventListener('scroll',scroll);window.removeEventListener('resize',scroll)};
  },[bodyClass,title,bare]);
  const navRef=useRef(null);
  useEffect(()=>{

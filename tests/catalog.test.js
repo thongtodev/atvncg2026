@@ -60,12 +60,17 @@ test('Gia tộc Anh Tài Toàn Năng comes from the catalogue',async()=>{
  const {familyBook,chunkEven}=await import('../src/models/family.js');
  assert.deepEqual(chunkEven([1,2,3,4,5,6,7,8,9],6).map(x=>x.length),[5,4]);
  assert.deepEqual(chunkEven([],4),[]);
+ const {chunkFull}=await import('../src/models/family.js');
+ assert.deepEqual(chunkFull([...Array(17).keys()],4).map(x=>x.length),[4,4,4,5]);
+ assert.deepEqual(chunkFull([...Array(10).keys()],4).map(x=>x.length),[4,4,2]);
+ assert.deepEqual(chunkFull([1],4).map(x=>x.length),[1]);
  const {pages,contents}=familyBook(f);
  assert.deepEqual([pages[0].kind,pages[1].kind,pages[2].kind],['cover','title','contents']);assert.deepEqual([pages.at(-2).kind,pages.at(-1).kind],['end','back']);
  assert.equal(new Set(pages.map(x=>x.id)).size,pages.length);
  const ids=k=>pages.filter(x=>x.kind===k).flatMap(x=>x.items.map(y=>y.id||y.key||y.title));
  assert.deepEqual(ids('members').sort(),f.members.map(a=>a.id).sort());
  assert.deepEqual(ids('trophies'),f.members.map(a=>a.id));
+ assert.ok(pages.filter(x=>x.kind==='trophies').every(x=>x.items.length>1&&x.items.length<=5));
  assert.equal(ids('awards').length,f.awards.filter(g=>g.group!=='Giải thưởng chính').reduce((n,g)=>n+g.items.length,0));
  assert.equal(ids('favourites').length,14);
  assert.equal(pages.filter(x=>x.kind==='headline').length,f.awards.find(g=>g.group==='Giải thưởng chính').items.length);

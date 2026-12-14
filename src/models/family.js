@@ -130,12 +130,18 @@ export const MAIN_AWARD_NOTES={'X-FIRE':'Chiến tướng của năm','X-LEADER'
 /** How many entries one page of the "sổ vàng" holds, per kind of page: the wide book (two 520×788 pages)
  *  and the compact one for phones (one 360×700 page). Pages never scroll, so these numbers are what fits. */
 export const BOOK_PAGE={wide:{width:520,height:788},compact:{width:360,height:700}};
-const PER_PAGE={wide:{members:5,trophies:9,awards:4,favourites:2},compact:{members:5,trophies:9,awards:4,favourites:2}};
+const PER_PAGE={wide:{members:5,trophies:4,awards:4,favourites:2},compact:{members:5,trophies:4,awards:4,favourites:2}};
 /** Split a list into the fewest pages of at most `size`, spread evenly (9 → 5 + 4, never 6 + 3). */
 export function chunkEven(list,size){
  const n=Math.ceil(list.length/size);if(!n)return [];
  const base=Math.floor(list.length/n),extra=list.length%n;let at=0;
  return Array.from({length:n},(_,i)=>{const k=base+(i<extra?1:0),part=list.slice(at,at+k);at+=k;return part});
+}
+/** Pages of exactly `size`; a single leftover joins the last page (17 by 4 → 4 + 4 + 4 + 5) instead of standing alone. */
+export function chunkFull(list,size){
+ const pages=[];for(let i=0;i<list.length;i+=size)pages.push(list.slice(i,i+size));
+ if(pages.length>1&&pages.at(-1).length===1)pages.at(-2).push(...pages.pop());
+ return pages;
 }
 const COUNT_UNIT={members:'Anh Tài',awards:'giải',favourites:'tiết mục'};
 /** The Gia tộc page as a book: an ordered list of pages, each { id (URL hash), section, title (section title), kind, … }.
@@ -162,7 +168,7 @@ export function familyBook(f,{compact=false}={}){
  }
  for(const x of f.alliances)if(x.members.length)section(slugify(x.house.name),x.house.name,'members',chunkEven(x.members,PER.members),{house:x.house},x.members.length+' '+COUNT_UNIT.members);
  if(f.unplaced.length)section('thanh-vien-khac','Thành viên Gia tộc','members',chunkEven(f.unplaced,PER.members),{},f.unplaced.length+' '+COUNT_UNIT.members);
- section('nhan-cup','Khoảnh khắc nhận cúp','trophies',chunkEven(f.members,PER.trophies),{},f.members.length+' '+COUNT_UNIT.members);
+ section('nhan-cup','Khoảnh khắc nhận cúp','trophies',chunkFull(f.members,PER.trophies),{},f.members.length+' '+COUNT_UNIT.members);
  for(const g of f.awards)if(g!==main)section(slugify(g.group),g.group,'awards',chunkEven(g.items,PER.awards),{},g.items.length+' '+COUNT_UNIT.awards);
  // favourite performances: one page per Công diễn, in broadcast order
  const byRound=[];
