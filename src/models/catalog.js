@@ -40,3 +40,6 @@ export const thumbAsset=path=>typeof path==='string'&&path.startsWith('/images/'
 /** Curly quotes around a joke; straight quotes in the data become curly ones. */
 export function quoteText(s){const t=(s||'').trim().replace(/"([^"\n]*)"/g,'“$1”');return /^[“‘]/.test(t)?t:'“'+t+'”'}
 export const shorten=(s,n=60)=>!s||s.length<=n?s:s.slice(0,n-1).trimEnd()+'…';
+
+/** Some imported text is stored decomposed (base letter + combining accent). Precompose it for display, so a Vietnamese letter is never drawn from two fonts while a web-font subset is still loading. */
+export const composeText=data=>Object.fromEntries(Object.entries(data).map(([t,rows])=>[t,rows.map(r=>Object.fromEntries(Object.entries(r).map(([k,v])=>[k,typeof v==='string'?v.normalize('NFC'):v])))]));

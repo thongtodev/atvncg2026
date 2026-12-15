@@ -30,6 +30,7 @@ export default function Concert({d}){
      <h2 id="setlist-title">Day {show.day}</h2>
      <p className="setlist__when"><time dateTime={show.date}>{formatDate(show.date)}</time><span>{show.venue}</span></p>
      <p className="setlist__count"><b>{show.songs.length}</b> bài</p>
+     {show.rotating>0&&<p className="setlist__key"><i aria-hidden="true"/>Bài đổi giữa các đêm tại {show.venue}</p>}
     </header>
     <ol className="setlist__songs" style={{'--rows':Math.ceil(show.songs.length/2)}}>
      {show.songs.map(s=><li key={s.position} className={'setlist__song'+(s.rotating?' is-rotating':'')}>
@@ -39,7 +40,6 @@ export default function Concert({d}){
       {s.rotating&&<span className="sr-only"> (đổi giữa các đêm)</span>}
      </li>)}
     </ol>
-    {show.rotating>0&&<p className="setlist__key"><i aria-hidden="true"/>Bài đổi giữa các đêm tại {show.venue}</p>}
    </article>
   </main>
  </Layout>;

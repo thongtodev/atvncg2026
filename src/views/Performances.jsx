@@ -4,15 +4,22 @@ import {Layout,Photo,MemberGrid,VideoActions,NotFound,External,SectionHead,TabSt
 import {family} from '../models/family.js';
 import {sortOrder,roundPath,housePath,performancePath,members,videoUrl,safeUrl,formatNumber,roundMark,roundLabel,roundPerformances,hasScores,roundThemeImage} from '../models/catalog.js';
 
+/** Heading for the round's performances outside the houses, named after what is actually there. */
+function soloTitle(d,ps){
+ const kinds=new Set(ps.map(p=>label(p,members(d,'artist_performance','performance_id',p.id))));
+ const solo=kinds.has('Cá nhân'),group=kinds.has('Nhóm');
+ return solo&&group?'Tiết mục cá nhân & nhóm':solo?'Tiết mục cá nhân':group?'Tiết mục nhóm':'Tiết mục đặc biệt';
+}
 const label=(p,ms)=>p.type?.toLowerCase()==='đặc biệt'?'Đặc biệt':ms.length===1?'Cá nhân':'Nhóm';
 
 /** One house in the programme: its taped photo and its performances as tickets. */
-function Act({d,r,h}){
+function Act({d,r,h,total,best}){
  const ps=sortOrder(d.performances.filter(p=>p.house_id===h.id&&p.performance_round_id===r.id));
  return <li className="act">
   <Link className="act__photo" to={housePath(r,h)} tabIndex={-1} aria-hidden="true"><span className="taped"><Photo thumb src={h.image} alt=""/></span></Link>
   <div className="act__body">
    <h3><Link to={housePath(r,h)}>{h.name} <span aria-hidden="true">→</span></Link></h3>
+   {total!=null&&<p className={'act__total'+(best?' is-best':'')}><span>Tổng điểm nhóm</span><b>{formatNumber(total)}</b>{best&&<em>Cao nhất {r.name}</em>}</p>}
    {ps.length>0&&<ul className="tickets" aria-label={'Tiết mục của '+h.name}>
     {ps.map(p=><li key={p.id}><Ticket to={performancePath(r,p)} kicker={p.type} title={p.title} score={p.group_score}/></li>)}
    </ul>}
@@ -27,6 +34,11 @@ export function Rounds({d}){
  const ps=sortOrder(d.performances.filter(p=>p.performance_round_id===r.id&&!p.house_id));
  const hs=sortOrder(d.houses.filter(h=>h.performance_round_id===r.id));
  const unit=r.number===0?'Nhóm':'Nhà',art=roundThemeImage(r);
+ // Finale: the competing alliances carry their total; the unscored closing numbers (Outro) get their own block.
+ const fam=family(d),totals=fam.final?.id===r.id&&fam.alliances.length>1?new Map(fam.alliances.map(x=>[x.house.id,x.total])):null;
+ const best=totals?fam.alliances[0].house.id:null;
+ const competing=totals?hs.filter(h=>totals.has(h.id)):hs,closing=totals?hs.filter(h=>!totals.has(h.id)):[];
+ const closingTitle=[...new Set(d.performances.filter(p=>closing.some(h=>h.id===p.house_id)).map(p=>p.type).filter(Boolean))].join(' · ')||'Tiết mục khác';
  return <Layout active="performances" bodyClass="round-page theme-yb" title={r.name}>
   <main className="round">
    <header className="programme">
@@ -46,12 +58,16 @@ export function Rounds({d}){
     {rounds.map(x=><Link key={x.id} className={x.id===r.id?'is-active':''} aria-current={x.id===r.id?'page':undefined} to={roundPath(x)}>{x.name}</Link>)}
    </TabStrip>
    {ps.length>0&&<section className="round-block" aria-labelledby="ps-title">
-    <SectionHead title={r.number===0?'Tiết mục đặc biệt':'Tiết mục cá nhân & nhóm'} id="ps-title"><span className="count">{ps.length} tiết mục</span></SectionHead>
+    <SectionHead title={r.number===0?'Tiết mục đặc biệt':soloTitle(d,ps)} id="ps-title"><span className="count">{ps.length} tiết mục</span></SectionHead>
     <ul className="photo-tickets">{ps.map(p=><li key={p.id}><Ticket image={p.image} to={performancePath(r,p)} kicker={label(p,members(d,'artist_performance','performance_id',p.id))} title={p.title} score={p.group_score}/></li>)}</ul>
    </section>}
    {hs.length>0&&<section className="round-block" aria-labelledby="hs-title">
-    <SectionHead title={r.number===0?'Các nhóm':'Các nhà'} id="hs-title"><span className="count">{hs.length} {unit.toLowerCase()}</span></SectionHead>
-    <ol className="acts">{hs.map(h=><Act key={h.id} d={d} r={r} h={h}/>)}</ol>
+    <SectionHead title={r.number===0?'Các nhóm':'Các nhà'} id="hs-title"><span className="count">{competing.length} {unit.toLowerCase()}</span></SectionHead>
+    <ol className="acts">{competing.map(h=><Act key={h.id} d={d} r={r} h={h} total={totals?.get(h.id)} best={h.id===best}/>)}</ol>
+   </section>}
+   {closing.length>0&&<section className="round-block" aria-labelledby="closing-title">
+    <SectionHead title={closingTitle} id="closing-title"><span className="count">{closing.length} nhóm</span></SectionHead>
+    <ol className="acts">{closing.map(h=><Act key={h.id} d={d} r={r} h={h}/>)}</ol>
    </section>}
    {!ps.length&&!hs.length&&<p className="empty">Đang cập nhật nội dung {r.name}.</p>}
   </main>

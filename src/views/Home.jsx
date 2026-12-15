@@ -51,7 +51,8 @@ export default function Home({d}){
     </div>
    </header>
 
-   <section className="classlist" aria-label={d.artists.length+' Anh Tài'}>
+   <section className="classlist" aria-labelledby="classlist-title">
+    <h2 className="sr-only" id="classlist-title">{d.artists.length} Anh Tài</h2>
     <ol className="portraits">{artists.map((a,i)=><Portrait key={a.id} a={a} index={i}/>)}</ol>
    </section>
   </main>

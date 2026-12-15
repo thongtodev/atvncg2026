@@ -12,12 +12,13 @@ const who=list=>list.map(a=>a.stage_name).join(', ');
 const Mount=({className='',children})=><span className={'mount '+className}>{children}<i className="mount__c" aria-hidden="true"/></span>;
 const Heading=({page,children})=><h2 className="leaf-title" tabIndex={-1} data-page-title>{children||page.title}{page.continued&&<small> (tiếp)</small>}</h2>;
 
-/** Front cover: the show's key art printed edge to edge. */
-function FrontCover(){
- return <div className="board board--art">
-  <Photo src={FAMILY_MEDIA.cover} alt="Bìa sổ: Anh Trai Vượt Ngàn Chông Gai 2026" loading="eager"/>
-  <Link className="board__home" to="/" aria-label="ATVNCG 2026 – Trang chủ">ATVNCG<em>/26</em></Link>
+/** Front cover: cloth binding with the show's key art tipped in as a plate and a way in. */
+function FrontCover({go}){
+ return <div className="board board--cover">
+  <Link className="board__home" to="/"><span aria-hidden="true">←</span> Niên khóa 26</Link>
+  <figure className="board__plate"><Photo src={FAMILY_MEDIA.cover} alt="Key art Anh Trai Vượt Ngàn Chông Gai 2026" loading="eager"/></figure>
   <h1 className="sr-only" tabIndex={-1} data-page-title>Sổ vàng Gia tộc Anh Tài Toàn Năng</h1>
+  <button type="button" className="board__open" onClick={()=>go(1)}>Mở sổ <span aria-hidden="true">→</span></button>
  </div>;
 }
 function BackCover(){
@@ -126,7 +127,7 @@ function End({f,go,contents}){
   <p className="sheet-end__mark" tabIndex={-1} data-page-title>Hết</p>
   <p>Gia tộc Anh Tài Toàn Năng · {f.final.name}</p>
   <p>Anh Trai Vượt Ngàn Chông Gai 2026</p>
-  <button type="button" className="text-link" onClick={()=>go(contents)}>← Về mục lục</button>
+  <p className="sheet-end__links"><button type="button" className="text-link" onClick={()=>go(contents)}>← Về mục lục</button><Link className="text-link" to="/">Về trang chủ</Link><Link className="text-link" to="/hoa-luc">Bảng điểm Hỏa Lực</Link></p>
  </div>;
 }
 
@@ -136,7 +137,7 @@ export default function Family({d}){
  if(!f.members.length||!f.final)return <NotFound/>;
  const {pages,contents}=familyBook(f,{compact:!wide}),toc=pages.findIndex(p=>p.kind==='contents');
  const render=(p,{go})=>{switch(p.kind){
-  case 'cover':return <FrontCover/>;
+  case 'cover':return <FrontCover go={go}/>;
   case 'title':return <TitlePage f={f}/>;
   case 'back':return <BackCover/>;
   case 'contents':return <Contents contents={contents} go={go}/>;
